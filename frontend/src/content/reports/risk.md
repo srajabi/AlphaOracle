@@ -5,123 +5,107 @@ date: "2026-12-01"
 
 ## Model: gemini/gemini-2.5-flash
 
-As an expert Risk Manager for this quantitative hedge fund, my focus is entirely on downside protection and managing geopolitical risk given the current market context.
+As an expert Risk Manager for a quantitative hedge fund, I've analyzed the provided market data, rule-based signals, and investment thesis to provide actionable recommendations for downside protection and geopolitical risk management.
 
-**Overall Market Posture & Regime Analysis:**
+**Overall Market Context Assessment:**
 
-1.  **Date:** 2026-12-01
-2.  **Market Regime:** The `MARKET DATA` states "Bull Volatile," but the `RULE-BASED SIGNAL STATES TODAY` (which is authoritative) indicates a "Transitional" regime with "low confidence." This is a critical discrepancy signaling heightened uncertainty.
-3.  **Risk Sentiment:** "Neutral" but with the **VIX elevated (21.96)** and the `fast_channel` in **"backwardation" (VIX/VIX3M 5d median > 1.0)**. Backwardation is a significant short-term warning sign, implying that traders expect near-term volatility to be higher than longer-term volatility, often seen before or during market downturns.
-4.  **Credit Spreads:** The `credit` signal is "clear" (`hyg_lqd_63d_relmom` is -0.0164, well above the -2% threshold for cracks), indicating no immediate systemic credit stress.
-5.  **Canary Signal:** Crucially, the `canary` signal is **"full_defensive,"** with "EWA" (Australia proxy) and "TLT" (long-duration bonds) identified as `negative_canaries`. This triggers the `P_sleeve` and `Y_core_sleeve` mandates to **"SLEEVE_TO_TREASURIES."** This is an unambiguous directive to de-risk.
-6.  **Dollar Strength:** "Strong Dollar" is signaling a "strong_uptrend" for UUP, acting as a "headwind for commodities and international assets."
-7.  **Real Rates:** "Rates declining" (TLT uptrend), which is "moderately favorable for equities." However, this is contradicted by TLT being a "negative canary" and broader inflationary pressures.
-8.  **Commodity Strength:** "Commodities weak" (GLD, SLV, XLE all in downtrend/strong_negative momentum). This signal conflicts with the inflationary risk from Middle East tensions, suggesting market pricing is more influenced by dollar strength or other factors, rather than an immediate, sustained commodity spike.
+The market is currently in a **"Transitional" regime with low confidence**, exhibiting **"Bull Volatile"** characteristics. Key rule-based signals are flashing strong warnings:
+*   **Fast Channel:** "Backwardation" (`^VIX/^VIX3M > 1.0` is 1.035), a critical tripwire for the **"Fast Crash" (Scenario C)** identified in our investment thesis. This indicates significant short-term market stress and a high probability of rapid, violent downside moves.
+*   **Canary Signal:** "Full Defensive" (EWA, TLT both negative momentum), further reinforcing a risk-off posture.
+*   **Risk Sentiment:** "Neutral" with an "elevated" VIX (21.96) and a "neutral" VIX trend. This confirms underlying fear.
+*   **Dollar Strength:** "Strong Dollar" is a headwind for commodities and international assets.
+*   **Real Rates:** "Rates Declining" is moderately favorable for equities, but this appears to be contradicted by Fed hike expectations and overall market volatility.
+*   **Commodity Strength:** "Commodities Weak" across the board (Gold, Silver, Energy all showing strong negative signals), despite recent oil price headlines.
+*   **Credit:** "Clear" in broad terms, suggesting no immediate systemic credit crunch, but isolated concerns exist (e.g., data center loans in LQD news).
+*   **SPY Trend:** `SPY` is barely above its 200-day SMA (732.92 vs 731.27), indicating a very weak "risk-on" trend that is vulnerable to breaking, which would trigger the "Slow Bear" (Scenario B) tripwire.
 
-**Synthesis of Market Environment:**
-The overall picture is one of extreme caution. Despite the nominal "Bull Volatile" header, the authoritative signals (`Transitional` regime, `elevated VIX`, `backwardation`, `full_defensive` canary) dictate a strong defensive posture. Multiple geopolitical flashpoints are active and contribute to this heightened risk. The market is positioned for potential short-term volatility and a possible deeper drawdown ("Slow Bear" or "Fast Crash" scenarios in the thesis are collectively 50%).
-
----
-
-**Geopolitical Catalyst Analysis & Risk Management Recommendations:**
-
-Here's an analysis of the critical geopolitical catalysts and actionable recommendations:
-
-### 1. Strait of Hormuz / Middle East Tensions (Iran-Israel, Oil Shipping Disruption)
-
-*   **What happened and severity:** Multiple news items from the last 24-48 hours report Iran actively attacking tugboats and tankers in the Strait of Hormuz, a direct escalation of the US-Iran conflict mentioned in our thesis. While not a full closure, these are acts of aggression impacting vital oil transit.
-    *   **Severity:** 8/10 (High). Direct military action impacting global energy supply routes carries immediate and severe economic and market risk, consistent with our "Iran factor" analysis in the thesis.
-*   **Sectors/Tickers Exposed:**
-    *   **Bullish:** Energy (XLE) due to potential supply shock, Gold (GLD, IAU) as a traditional safe haven and inflation hedge.
-    *   **Bearish:** Broad market indices (SPY, QQQ, DIA, VOO, VTI, VT) due to risk-off sentiment. Long-duration bonds (TLT, TMF) due to inflationary pressures offsetting flight-to-safety demand.
-*   **Recommended Hedges:**
-    *   **Increase allocation to Gold (GLD, IAU):** The provided `long_call` ideas for GLD (e.g., `GLD261218C00341000` or `GLD261224C00340000`) are suitable directional expressions. Given the defensive mandate, direct ETF purchase may also be prudent.
-    *   **Strategic (but cautious) allocation to Energy (XLE):** As an explicit hedge against oil supply shocks, a modest, controlled position in XLE can be considered, acknowledging its current "strong_negative" momentum per commodity strength indicators.
-    *   **Protective Puts on broad market ETFs (SPY, QQQ):** Use the provided `long_put` ideas (e.g., `SPY261218P00711000`, `QQQ261218P00638000`) for downside protection.
-*   **Time Horizon:** Immediate (hours/days) for market reaction, extending to weeks/months if escalation continues.
-
-### 2. China-Taiwan Escalation (Semiconductor Supply Chain Risk)
-
-*   **What happened and severity:** Taiwan is tightening AI chip export controls to China, further fueling trade tensions. Critically, news reports indicate **Vanguard’s VXUS fell 7% this week, with Taiwan's stock market posting its worst week since 1991.** SemiAnalysis also warns of "order cancellations and freezes" for TSMC due to new US rules on Chinese chip designers. This is a direct, tangible impact.
-    *   **Severity:** 7/10 (High). Direct impact on global semiconductor supply chains and explicit market reactions signal significant investor apprehension, aligning with the thesis's concern about "narrow breadth" and the fragility of the AI capex cycle.
-*   **Sectors/Tickers Exposed:**
-    *   **Bearish:** Semiconductor stocks (TSM, NVDA, AMD, INTC, MU, KLAC, AVGO, WDC, STX), broader technology ETFs (QQQ, XLK), and international equities (VXUS).
-    *   **Bullish:** Gold (GLD, IAU) as a safe haven, Volatility (^VIX).
-*   **Recommended Hedges:**
-    *   **Reduce exposure to semiconductor and tech stocks/ETFs:** This is a key area of vulnerability.
-    *   **Protective Puts:** On highly exposed individual semiconductor names like TSM, NVDA, AMD, INTC, as well as QQQ and XLK.
-    *   **Trim International Equity (VXUS) exposure:** The direct impact on VXUS is a strong signal to reduce this allocation.
-*   **Time Horizon:** Immediate, as market reaction is already evident, with ongoing implications for weeks/months as supply chain disruptions unfold.
-
-### 3. Trade War / Sanctions / Export Controls
-
-*   **What happened and severity:** Ongoing news about new US tariffs (Brazilian aircraft, sugar) and EU opposition to US chip curbs. Nvidia has appointed a new compliance chief, indicating direct corporate responses to tightening export controls. Our thesis highlights the "Trump factor" as a "persistent regime feature" of structural tariffs and episodic headline volatility.
-    *   **Severity:** 6/10 (Moderate-High). While ongoing rather than a sudden shock, it contributes to persistent `risk_off` sentiment and uncertainty for global trade-dependent sectors, particularly technology.
-*   **Sectors/Tickers Exposed:**
-    *   **Bearish:** Technology (NVDA, TSM, AMD, INTC, QQQ, XLK), potentially Industrials (XLI) if global trade slows.
-    *   **Bullish:** Gold (GLD, IAU).
-*   **Recommended Hedges:**
-    *   **Maintain reduced exposure to tech and semiconductors.**
-    *   **Continue holding Gold (GLD, IAU) as a structural hedge.**
-*   **Time Horizon:** Ongoing structural risk, with short-term volatility around policy announcements (days/weeks).
-
-### 4. Fed Policy Surprises (Hawkish/Dovish Pivot)
-
-*   **What happened and severity:** A December 9th Fed rate hike is "100% priced in." However, "Steady US Job Growth Keeps Fed's Focus on Inflation," and calls for a larger-than-expected hike exist ("Ed Yardeni Wants Double the Fed Rate Hike"). Conversely, "Bessent Warns the Fed Could Be Making a 'Policy Mistake' if It Over-Tightens," highlighting the Fed's "cornered" position as per our thesis. Any surprise in the magnitude or forward guidance could be highly disruptive.
-    *   **Severity:** 7/10 (High for surprise). The market has priced in a hike, but a more hawkish tilt or aggressive forward guidance could spark a significant risk-off event.
-*   **Sectors/Tickers Exposed:**
-    *   **Bearish (hawkish surprise):** Rates-sensitive assets: broader equities (SPY, QQQ), long-duration bonds (TLT, TMF).
-    *   **Bullish (hawkish surprise):** US Dollar (UUP).
-    *   **Bullish (dovish surprise/less hawkish than feared):** Equities (SPY, QQQ), long-duration bonds (TLT, TMF).
-*   **Recommended Hedges:**
-    *   **Protective Puts on broad market ETFs (SPY, QQQ) and long bonds (TLT):** The thesis explicitly states "TLT-as-hedge remains suspect (2022 lesson)," emphasizing its vulnerability to inflation even as rates rise.
-    *   **Maintain Gold (GLD, IAU) exposure:** As an alternative safe haven if both equities and traditional bonds suffer.
-*   **Time Horizon:** Days, leading up to and immediately following the December 9th FOMC meeting.
-
-### 5. Recession Signals (Layoffs, Unemployment, Economic Slowdown)
-
-*   **What happened and severity:** Mixed signals. US job growth is "steady," but "long-term unemployment continued to rise." Reports reconcile "strong output growth with rising unemployment." AI investments are "keeping US economic growth in gear, for now," but this is a temporary factor. International reports (Finland, youth unemployment) show increasing global weakness. The model’s tagging of even positive news as `recession_signal` implies a persistent underlying concern.
-    *   **Severity:** 5/10 (Moderate for immediate, 7/10 for longer-term growing concern). While no immediate crash signal, this points towards the "Slow Bear" scenario (30% probability in thesis) unfolding over quarters.
-*   **Sectors/Tickers Exposed:**
-    *   **Bearish:** Cyclical sectors (XLY, XLI, XLB, XLF), broader market indices (SPY, QQQ, DIA, IWM, VTI, VT).
-    *   **Bullish:** Defensive sectors (XLU, XLP, XLV), Gold (GLD, IAU), and potentially bonds (TLT) as a flight to safety (but note TLT's other risks).
-*   **Recommended Hedges:**
-    *   **Rotate into Defensive Sectors (XLU, XLP, XLV):** These sectors typically outperform during economic slowdowns.
-    *   **Maintain Gold (GLD, IAU) exposure.**
-    *   **Protective Puts on broad market indices (SPY, QQQ, IWM) and cyclical sector ETFs.**
-*   **Time Horizon:** Weeks to months, as economic data unfolds and impacts corporate earnings and Fed policy.
+The confluence of an active "Fast Crash" tripwire (VIX backwardation) and a "full_defensive" canary signal, coupled with immediate and severe geopolitical news, aligns perfectly with our **"Defensive-leaning, gap-risk aware" macro posture**.
 
 ---
 
-**Consolidated Actionable Recommendations for Downside Protection and Geopolitical Risk:**
+**Analysis of Critical Geopolitical Catalysts & Recommendations:**
 
-Given the convergence of multiple high-severity geopolitical risks, coupled with the authoritative **"full_defensive" canary signal** and **VIX backwardation**, the portfolio must aggressively de-risk and prioritize capital preservation.
+**1. Strait of Hormuz / Middle East Tensions (Iran-Israel, Oil Shipping Disruption)**
 
-1.  **Increase Cash Holdings:**
-    *   **Action:** Systematically and significantly **INCREASE CASH** in the portfolio. This is the primary defensive move in a "full_defensive" regime with high uncertainty.
-    *   **Time Horizon:** Immediate.
+*   **What happened and severity:** News directly reports "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open" and "Oil gains more than $1 as Mideast disruptions counter supply glut concern." This is a clear escalation of the "Active US-Iran war" cited in our thesis. This direct attack on shipping is highly severe and pushes the market toward a "Fast Crash" scenario.
+    *   **Severity:** 9/10 (High escalation, direct military action impacting global trade, could trigger full Hormuz closure).
+*   **Sectors/Tickers Exposed:**
+    *   **Bearish:** Broad market equity indices (SPY, QQQ, VOO, IWM, DIA, VTI, VXUS), given the significant risk-off implications and inflationary pressures. Global trade and supply chains.
+    *   **Bullish/Hedge:** Traditionally Energy (XLE) and Gold (GLD, IAU) as inflation/safe-haven plays. However, our intermarket indicators show XLE and GLD with "strong_negative" momentum, suggesting the market is not yet fully pricing a sustained rally or other disinflationary forces are dominant.
+*   **Recommended Hedges:**
+    *   **Immediate Action:** Maintain high cash allocation (our current portfolio is already well-positioned).
+    *   **Protective Puts:** Immediately initiate protective put positions on broad market ETFs (SPY, QQQ).
+    *   **Options Idea (Recommended):** Buy **1 contract of XLE Long Put (strike 44.5, current price 62.22, exp. 2026-12-18)**. This provides direct downside protection against the energy sector, acknowledging the "commodities weak" signal for XLE and the potential for a broader economic downturn to outweigh immediate supply-shock-induced price spikes.
+    *   **Avoid:** New directional long bets on oil/energy stocks until their technicals improve, despite war headlines. The thesis advises against directionally trading war headlines.
+*   **Time Horizon:** Immediate (attacks are current), with potential for rapid escalation over days to weeks.
 
-2.  **Sell / Trim Risky Assets:**
-    *   **Leveraged ETFs (UPRO, SSO, TQQQ, TMF):** **SELL ALL** positions immediately. These products are designed to perform poorly in volatile, non-trending markets and amplify losses during drawdowns. Their risk is unacceptable in a backwardation environment.
-    *   **International Equities (VXUS, EWA, VGK):** **SELL/TRIM** these exposures. VXUS's recent drop due to Taiwan's market signals acute vulnerability, and EWA is a negative canary.
-    *   **Semiconductors & High-Growth Technology (TSM, NVDA, AMD, INTC, MU, KLAC, AVGO, WDC, STX, TSLA, GOOGL, AMZN, META, NFLX, PLTR, CRWD, NBIS, ORCL, QQQ, XLK):** These assets are highly exposed to China-Taiwan tensions, trade wars, and potential AI capex deceleration/margin compression. Many have already shown significant technical weakness.
-        *   **Action:** **TRIM** positions in these individual names and associated ETFs. Consider outright **SELL** for names with poor technicals (e.g., those trading significantly below their 50-day and 200-day SMAs, like AMD, TSM, INTC, MU, MSFT).
-        *   **Time Horizon:** Immediate.
+**2. Fed Policy Surprises (Hawkish/Dovish Pivot)**
 
-3.  **Hedge Existing Positions (Protective Puts):**
-    *   **Broad Market ETFs (SPY, QQQ):** For any remaining core equity exposure, **BUY PROTECTIVE PUTS**. The provided `long_put` ideas (e.g., `SPY261218P00711000`, `QQQ261218P00638000`) are suitable. Focus on slightly out-of-the-money (OTM) puts for cost-effectiveness while offering significant downside protection.
-    *   **Individual High-Beta Stocks:** If any exposure to highly volatile tech/semiconductor names is maintained, consider purchasing protective puts on them.
-    *   **Time Horizon:** Immediate.
+*   **What happened and severity:** Multiple headlines indicate "Fed Rate Hike Expected December 9 As Inflation Stays High" and "The Fed Is All but Guaranteed to Hike Rates in December." The macro thesis highlights the Fed is "cornered" (cannot cut into 4.2% CPI, cannot hike into a war economy). While a hike is priced, unexpected hawkish guidance or a surprise pause could significantly impact markets.
+    *   **Severity:** 7/10 (High impact, imminent decision).
+*   **Sectors/Tickers Exposed:**
+    *   **Bearish (if hawkish surprise/sustained hikes):** Rate-sensitive growth stocks (QQQ, NVDA, MSFT, AAPL, AMZN, META, GOOGL, AMD), long-duration bonds (TLT, TMF).
+    *   **Bullish (if dovish surprise/cuts expected):** The above assets would benefit.
+*   **Recommended Hedges:**
+    *   **Options Idea (Recommended):** Buy **1 contract of TLT Long Put (strike 61.0, current price 81.51, exp. 2026-12-18)**. This hedges against a sharper-than-expected bond sell-off if the Fed's stance or forward guidance is more hawkish than currently anticipated, or if current "rates declining" signal reverses.
+    *   **Avoid:** Leveraged ETFs (TMF) around this event due to amplified volatility.
+*   **Time Horizon:** Immediate (leading up to December 9th meeting), with market reaction over days to weeks.
 
-4.  **Allocate to Safe Havens & Defensive Sectors:**
-    *   **Gold (GLD, IAU):** **INCREASE ALLOCATION.** Gold is a primary inflation hedge against ongoing Middle East supply shocks and general risk-off sentiment. The provided `long_call` ideas for GLD are a viable directional way to express this view.
-    *   **Defensive Sectors (XLU, XLP, XLV):** **ROTATE CAPITAL INTO** these sector ETFs. Utilities, Consumer Staples, and Healthcare typically show resilience during economic downturns.
-    *   **Energy (XLE):** Consider a **MODEST, STRATEGIC ALLOCATION** to XLE as a direct hedge against Middle East oil supply disruptions and energy-led inflation. This is a tactical play, counteracting its current negative momentum.
-    *   **Treasuries:** While the "SLEEVE_TO_TREASURIES" mandate is clear, TLT itself is a "negative canary" and vulnerable to inflation. This implies a need for **CAUTIOUS, MANAGED TREASURY EXPOSURE.** This might involve shorter-duration treasury ETFs (not explicitly provided but implicit in the mandate interpretation) or very actively managed long-bond positions if used as a flight-to-safety asset, recognizing their inflation sensitivity. Given the `full_defensive` signal and the specific macro thesis, a bias towards cash within the "treasury sleeve" is prudent.
+**3. Trade War / Sanctions / Export Controls**
 
-5.  **Avoid Cash-Secured Puts (CSPs):**
-    *   **Action:** **AVOID WRITING CASH-SECURED PUTS** in this volatile environment. The potential for assignment at a higher price than desired, especially during a rapid market correction, is high, and the current premiums for many provided OTM puts are minimal (e.g., AAPL261224P00245000 with 0 bid, CEG261218P00195000 with 0 bid). The risk-reward is unfavorable given the defensive posture.
-    *   **Time Horizon:** Immediate.
+*   **What happened and severity:** Recent news includes "US China Business Advisory: Export Control Risks" and "EU joins Dutch in urging US not to impose export controls law." Nvidia also named a new compliance chief, a direct response to this environment. Our thesis cites the "Trump factor" leading to a "tariff-structural" and "inflation-tolerant" regime.
+    *   **Severity:** 6/10 (Persistent, tightening environment with potential for economic disruption).
+*   **Sectors/Tickers Exposed:**
+    *   **Bearish:** Semiconductor stocks (NVDA, TSM, AMD, INTC, MU, KLAC, NBIS), global manufacturing, and international equities (VXUS, VT, EWC, VGK, EWA) due to reduced trade flows and increased friction.
+*   **Recommended Hedges:**
+    *   **Protective Puts:** Initiate protective puts on highly exposed semiconductor names from the watchlist (NVDA, TSM, AMD, INTC).
+    *   **Reduce Exposure:** Trim holdings in international equity ETFs (VXUS, VT, EWC, VGK, EWA) due to dual headwinds from strong dollar and trade policy.
+    *   **Avoid:** New long positions in companies heavily dependent on US-China trade.
+*   **Time Horizon:** Ongoing, evolving over weeks to months (persistent regime feature).
 
-**Summary of Tactical Shift:**
-The portfolio must aggressively pivot to a capital preservation strategy. This means significantly raising cash, eliminating leveraged products, reducing exposure to growth and international equities, and implementing targeted hedges with gold and defensive sector rotation. The fund's mandates and the confluence of geopolitical risks leave no room for complacency.
+**4. Recession Signals (Layoffs, Unemployment, Economic Slowdown)**
+
+*   **What happened and severity:** Macro news highlights "Rising Debt and Interest Rates are Harming America\u2019s Fiscal and Economic Outlook," with persistent reports of "rising long-term unemployment." This contributes to the "Slow Bear" scenario in our thesis.
+    *   **Severity:** 6/10 (Building underlying pressure, not an acute trigger, but a persistent risk).
+*   **Sectors/Tickers Exposed:**
+    *   **Bearish:** Cyclical stocks, broad market equities (SPY, QQQ, IWM, XLY, XLB, XLI, XLF).
+    *   **Bullish/Hedge:** Defensive sectors (XLU, XLP), Gold (GLD, IAU), Cash.
+*   **Recommended Hedges:**
+    *   **Sector Rotation:** Shift allocation towards defensive sectors (XLU, XLP).
+    *   **Protective Puts:** On broad market ETFs (SPY, QQQ) and cyclical sector ETFs (XLY, XLI).
+    *   **Maintain Cash:** This remains a primary safe haven.
+*   **Time Horizon:** Ongoing, building risk over weeks to months.
+
+---
+
+**Consolidated Actions & Portfolio Implications:**
+
+Based on the heightened risk environment, confirmed by the "Backwardation" (Fast Crash tripwire) and "Full Defensive" canary signals, and the immediate geopolitical events, our strategy must be unequivocally defensive.
+
+**Immediate Actions (Today):**
+
+1.  **Avoid New Risky Positions:**
+    *   **DO NOT INITIATE ANY NEW CASH SECURED PUTS.** These strategies involve a commitment to buy stock at a fixed price, which is unacceptable in a "Fast Crash" scenario. The potential for assignment in a rapidly declining market is too high for the minimal premium earned from these OTM options.
+    *   **AVOID the speculative XLE Long Call.** This contradicts the defensive posture and market signals.
+    *   **NO NEW LONG POSITIONS** in broad market equities (SPY, QQQ, VOO, IWM, DIA, VTI, VXUS), high-beta growth (NVDA, TSM, AMD, MSFT, AAPL, GOOGL, META), or leveraged ETFs (TQQQ, UPRO).
+
+2.  **Implement Downside Hedges:**
+    *   **PURCHASE 1 contract of TLT Long Put (TLT261218P00061000).** This provides direct protection against bond market weakness around the upcoming Fed decision.
+    *   **PURCHASE 1 contract of XLE Long Put (XLE261218P00044500).** This hedges against potential downside in the energy sector, reflecting broader economic concerns despite current geopolitical tensions, aligning with "commodities weak" signal.
+    *   **For any existing equity holdings not specified above (watchlist assets implicitly assumed): Initiate protective put strategies on core equity positions** (e.g., SPY, QQQ) and specifically exposed semiconductor stocks (NVDA, TSM, AMD, INTC) and FAANG names (MSFT, AAPL, AMZN, META, GOOGL). Tailor strike prices and expirations to achieve desired coverage given current implied volatility levels.
+
+3.  **Portfolio Rebalancing (if applicable):**
+    *   **Maintain (or increase) high cash allocation.** Our current portfolio is already 87184.98 in CASH, which is a strong starting point.
+    *   **Trim existing long positions** in broad market ETFs and high-beta growth stocks, especially any leveraged positions.
+    *   **Consider rotating capital towards defensive sectors** such as Utilities (XLU) and Consumer Staples (XLP), away from cyclicals.
+    *   **Reduce exposure to International Equities (VXUS, VT, EWC, VGK, EWA)** due to strong dollar headwinds and increased global trade friction.
+
+**Ongoing Monitoring:**
+
+*   **Critically monitor the SPY price relative to its 200-day SMA.** A monthly close below this level would confirm a shift to the "Slow Bear" scenario.
+*   **Track HYG/LQD relative momentum.** A drop below -2% would signal developing credit cracks, further confirming "Slow Bear."
+*   **Watch USDJPY closely for a rapid move below 140,** indicating yen carry trade stress.
+*   **Any hyperscaler Q2 earnings guidance cuts for FY27 capex** would trigger a material shift to the "Slow Bear" scenario.
+*   **Real-time news on Strait of Hormuz situation:** A full closure for a week+ would immediately push to "Fast Crash" mechanics.
+
+The market environment is highly unstable and warrants extreme caution. Our quantitative signals and investment thesis demand a strong defensive stance with specific hedges to protect capital against both immediate and developing risks.

@@ -1,15 +1,5 @@
 {
-  "last_updated_utc": "2026-11-28T02:58:34.189176+00:00",
+  "last_updated_utc": "2026-12-01T09:36:13.311000+00:00",
   "error": "",
-  "results": [
-    {
-      "trade": {
-        "ticker": "GLD",
-        "action": "buy",
-        "notional_value": 26155.49
-      },
-      "status": "skipped",
-      "reason": "No available buying power."
-    }
-  ]
+  "results": []
 }
