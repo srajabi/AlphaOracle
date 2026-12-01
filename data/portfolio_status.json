@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-01T05:21:18.341922+00:00",
+  "last_updated_utc": "2026-12-01T09:36:22.916334+00:00",
   "accounts": {
     "dev": {
       "account_id": "dev",
@@ -7,7 +7,7 @@
       "strategy": "Advanced LLM Strategy",
       "frequency": "2x Daily (10 AM & 3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-01T05:21:18.005609+00:00",
+      "last_updated_utc": "2026-12-01T09:36:21.787685+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -25,72 +25,72 @@
       "strategy": "Standard LLM Strategy",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-01T05:21:18.064119+00:00",
+      "last_updated_utc": "2026-12-01T09:36:21.934281+00:00",
       "ok": true,
       "error": "",
       "account": {
         "status": "ACTIVE",
         "cash": -244670.41,
-        "equity": 339745.015585,
+        "equity": 340116.20819,
         "buying_power": 0.0,
-        "portfolio_value": 95074.61
+        "portfolio_value": 95445.8
       },
       "positions": [
         {
           "symbol": "AVGO",
           "qty": 10.328482377,
-          "market_value": 3394.972157,
-          "current_price": 328.7,
+          "market_value": 3423.891908,
+          "current_price": 331.5,
           "avg_entry_price": 422.06007,
-          "unrealized_pl": -964.267838
+          "unrealized_pl": -935.348087
         },
         {
           "symbol": "CRWD",
           "qty": 15.610769023,
-          "market_value": 3559.255337,
-          "current_price": 228.0,
+          "market_value": 3618.107936,
+          "current_price": 231.77,
           "avg_entry_price": 223.396426,
-          "unrealized_pl": 71.86533
+          "unrealized_pl": 130.717929
         },
         {
           "symbol": "GLD",
           "qty": 112.531044305,
-          "market_value": 37450.331545,
-          "current_price": 332.8,
+          "market_value": 37697.899842,
+          "current_price": 335.0,
           "avg_entry_price": 413.134263,
-          "unrealized_pl": -9040.098509
+          "unrealized_pl": -8792.530212
         },
         {
           "symbol": "IAU",
           "qty": 42.189571739,
-          "market_value": 2857.499694,
-          "current_price": 67.73,
+          "market_value": 2898.887664,
+          "current_price": 68.711,
           "avg_entry_price": 82.66,
-          "unrealized_pl": -629.890306
+          "unrealized_pl": -588.502336
         },
         {
           "symbol": "IWM",
           "qty": 29.155207009,
-          "market_value": 7994.940866,
-          "current_price": 274.22,
+          "market_value": 8011.850886,
+          "current_price": 274.8,
           "avg_entry_price": 299.02,
-          "unrealized_pl": -723.049134
+          "unrealized_pl": -706.139114
         },
         {
           "symbol": "NVDA",
           "qty": 23.683251164,
-          "market_value": 3626.853083,
-          "current_price": 153.14,
+          "market_value": 3632.300231,
+          "current_price": 153.37,
           "avg_entry_price": 220.877191,
-          "unrealized_pl": -1604.236908
+          "unrealized_pl": -1598.78976
         },
         {
           "symbol": "QQQ",
           "qty": 12.09723242,
-          "market_value": 7981.270061,
-          "current_price": 659.76,
+          "market_value": 7994.818962,
+          "current_price": 660.88,
           "avg_entry_price": 721.31705,
-          "unrealized_pl": -744.669941
+          "unrealized_pl": -731.12104
         },
         {
           "symbol": "QUAL",
@@ -103,58 +103,58 @@
         {
           "symbol": "SCHD",
           "qty": 1.567381043,
-          "market_value": 55.547984,
-          "current_price": 35.44,
+          "market_value": 55.642027,
+          "current_price": 35.5,
           "avg_entry_price": 34.184412,
-          "unrealized_pl": 1.967985
+          "unrealized_pl": 2.062028
         },
         {
           "symbol": "SPY",
           "qty": 0.546795643,
-          "market_value": 401.211303,
-          "current_price": 733.75,
+          "market_value": 401.976817,
+          "current_price": 735.15,
           "avg_entry_price": 681.26,
-          "unrealized_pl": 28.701303
+          "unrealized_pl": 29.466817
         },
         {
           "symbol": "TSM",
           "qty": 10.348026519,
-          "market_value": 3830.115055,
-          "current_price": 370.13,
+          "market_value": 3812.41993,
+          "current_price": 368.42,
           "avg_entry_price": 421.262933,
-          "unrealized_pl": -529.124947
+          "unrealized_pl": -546.820072
         },
         {
           "symbol": "VOO",
           "qty": 21.468994784,
-          "market_value": 14473.966903,
-          "current_price": 674.18,
+          "market_value": 14506.170396,
+          "current_price": 675.68,
           "avg_entry_price": 710.088672,
-          "unrealized_pl": -770.923092
+          "unrealized_pl": -738.719599
         },
         {
           "symbol": "VTI",
           "qty": 94.066072393,
-          "market_value": 34109.29851,
-          "current_price": 362.61,
+          "market_value": 34018.05442,
+          "current_price": 361.64,
           "avg_entry_price": 370.739302,
-          "unrealized_pl": -764.691511
+          "unrealized_pl": -855.935601
         },
         {
           "symbol": "XLE",
           "qty": 890.815381655,
-          "market_value": 55738.31843,
-          "current_price": 62.57,
+          "market_value": 55880.848891,
+          "current_price": 62.73,
           "avg_entry_price": 58.149131,
-          "unrealized_pl": 3938.178105
+          "unrealized_pl": 4080.708566
         },
         {
           "symbol": "XLF",
           "qty": 234.537769784,
-          "market_value": 13338.162968,
-          "current_price": 56.87,
+          "market_value": 13399.306964,
+          "current_price": 57.1307,
           "avg_entry_price": 55.756435,
-          "unrealized_pl": 261.173052
+          "unrealized_pl": 322.317048
         },
         {
           "symbol": "XLI",
@@ -167,18 +167,18 @@
         {
           "symbol": "XLP",
           "qty": 507.827338654,
-          "market_value": 46263.070551,
-          "current_price": 91.1,
+          "market_value": 46212.287818,
+          "current_price": 91.0,
           "avg_entry_price": 82.787941,
-          "unrealized_pl": 4221.0908
+          "unrealized_pl": 4170.308067
         },
         {
           "symbol": "XLU",
           "qty": 1316.195994828,
-          "market_value": 57544.088894,
-          "current_price": 43.72,
+          "market_value": 57425.631254,
+          "current_price": 43.63,
           "avg_entry_price": 45.56465,
-          "unrealized_pl": -2427.920942
+          "unrealized_pl": -2546.378582
         },
         {
           "symbol": "XLV",
@@ -196,7 +196,7 @@
       "strategy": "TQQQ Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-01T05:21:18.115650+00:00",
+      "last_updated_utc": "2026-12-01T09:36:22.089743+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -214,24 +214,24 @@
       "strategy": "Dual Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-01T05:21:18.186018+00:00",
+      "last_updated_utc": "2026-12-01T09:36:22.298606+00:00",
       "ok": true,
       "error": "",
       "account": {
         "status": "ACTIVE",
         "cash": -223690.56,
-        "equity": 320648.75,
+        "equity": 321260.55,
         "buying_power": 0.0,
-        "portfolio_value": 96958.19
+        "portfolio_value": 97569.99
       },
       "positions": [
         {
           "symbol": "SPY",
           "qty": 437.0,
-          "market_value": 320648.75,
-          "current_price": 733.75,
+          "market_value": 321260.55,
+          "current_price": 735.15,
           "avg_entry_price": 701.357231,
-          "unrealized_pl": 14155.640053
+          "unrealized_pl": 14767.440053
         }
       ]
     },
@@ -241,32 +241,32 @@
       "strategy": "Sector Rotation",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-01T05:21:18.229946+00:00",
+      "last_updated_utc": "2026-12-01T09:36:22.427955+00:00",
       "ok": true,
       "error": "",
       "account": {
         "status": "ACTIVE",
-        "cash": -321053.17,
-        "equity": 433512.7,
+        "cash": -321053.19,
+        "equity": 433055.9,
         "buying_power": 0.0,
-        "portfolio_value": 112459.53
+        "portfolio_value": 112002.71
       },
       "positions": [
         {
           "symbol": "XLP",
           "qty": 1571.0,
-          "market_value": 143118.1,
-          "current_price": 91.1,
+          "market_value": 142961.0,
+          "current_price": 91.0,
           "avg_entry_price": 92.261279,
-          "unrealized_pl": -1824.369309
+          "unrealized_pl": -1981.469309
         },
         {
           "symbol": "XLU",
           "qty": 3330.0,
-          "market_value": 145587.6,
-          "current_price": 43.72,
+          "market_value": 145287.9,
+          "current_price": 43.63,
           "avg_entry_price": 43.7,
-          "unrealized_pl": 66.6
+          "unrealized_pl": -233.1
         },
         {
           "symbol": "XLV",
@@ -284,7 +284,7 @@
       "strategy": "Mean Reversion",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-01T05:21:18.289465+00:00",
+      "last_updated_utc": "2026-12-01T09:36:22.574616+00:00",
       "ok": true,
       "error": "",
       "account": {
