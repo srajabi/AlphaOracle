@@ -1,14 +1,14 @@
-# AlphaOracle Daily - 2026-12-01
+# AlphaOracle Daily - 2026-12-02
 
 ## Signals (rules govern; everything below is commentary)
 
-**Mandate instruction:** SLEEVE_TO_TREASURIES
+**Mandate instruction:** SLEEVE_INVESTED
 
 | Signal | State | Detail |
 |---|---|---|
-| Trend (monthly 200dma) | risk_on | 3.07% vs SMA, as of 2026-10-30 |
-| VIX term structure | backwardation | ratio 1.035 |
-| Credit (HYG/LQD 63d) | clear | -0.0164 |
+| Trend (monthly 200dma) | risk_on | 1.18% vs SMA, as of 2026-11-30 |
+| VIX term structure | clear | ratio 1.0 |
+| Credit (HYG/LQD 63d) | clear | -0.0123 |
 | Canary breadth | full_defensive | negative: ['EWA', 'TLT'] |
 
 ## Thesis Sentinel
@@ -151,7 +151,7 @@ The prevailing market conditions and quantitative signals strongly advocate for 
 | dev | insufficient_history |
 | prod_1 | insufficient_history |
 | prod_2 | on_script |
-| prod_3 | watch |
+| prod_3 | on_script |
 | prod_4 | on_script |
 | prod_5 | insufficient_history |
 

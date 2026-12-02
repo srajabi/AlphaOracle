@@ -1,22 +1,22 @@
 {
-  "generated_at_utc": "2026-12-01T09:31:22.770324+00:00",
+  "generated_at_utc": "2026-12-02T12:45:37.054411+00:00",
   "ips": "claude/ips_case_study.md",
   "signals": {
     "slow_channel": {
       "state": "risk_on",
-      "as_of_month_end": "2026-10-30",
-      "price": 44.64,
-      "sma200": 43.31,
-      "distance_pct": 3.07
+      "as_of_month_end": "2026-11-30",
+      "price": 44.21,
+      "sma200": 43.69,
+      "distance_pct": 1.18
     },
     "fast_channel": {
-      "state": "backwardation",
-      "vix_vix3m_5d_median": 1.035,
-      "as_of": "2026-11-30"
+      "state": "clear",
+      "vix_vix3m_5d_median": 1.0,
+      "as_of": "2026-12-01"
     },
     "credit": {
       "state": "clear",
-      "hyg_lqd_63d_relmom": -0.0164
+      "hyg_lqd_63d_relmom": -0.0123
     },
     "canary": {
       "state": "full_defensive",
@@ -25,14 +25,14 @@
         "TLT"
       ],
       "momentum": {
-        "EWA": -0.0477,
-        "TLT": -0.0032
+        "EWA": -0.0336,
+        "TLT": -0.0249
       }
     }
   },
   "mandates": {
-    "P_sleeve": "SLEEVE_TO_TREASURIES",
-    "Y_core_sleeve": "SLEEVE_TO_TREASURIES",
+    "P_sleeve": "SLEEVE_INVESTED",
+    "Y_core_sleeve": "SLEEVE_INVESTED",
     "Y_satellite": "see registered champion state (canary signal above for canary_daa_*)"
   }
 }
