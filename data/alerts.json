@@ -1,32 +1,7 @@
 {
-  "generated_at_utc": "2026-12-02T12:45:37.082080+00:00",
-  "tier": "ACTION",
-  "alerts": [
-    {
-      "key": "mandate:P_sleeve",
-      "label": "Mandate P equity sleeve",
-      "from": "SLEEVE_TO_TREASURIES",
-      "to": "SLEEVE_INVESTED",
-      "tier": "ACTION",
-      "detail": ""
-    },
-    {
-      "key": "mandate:Y_core_sleeve",
-      "label": "Mandate Y core sleeve",
-      "from": "SLEEVE_TO_TREASURIES",
-      "to": "SLEEVE_INVESTED",
-      "tier": "ACTION",
-      "detail": ""
-    },
-    {
-      "key": "signal:fast_channel",
-      "label": "VIX term structure",
-      "from": "backwardation",
-      "to": "clear",
-      "tier": "INFO",
-      "detail": "vix_vix3m_5d_median=1.0"
-    }
-  ],
+  "generated_at_utc": "2026-12-02T16:21:42.084600+00:00",
+  "tier": "NONE",
+  "alerts": [],
   "states": {
     "mandate:P_sleeve": "SLEEVE_INVESTED",
     "mandate:Y_core_sleeve": "SLEEVE_INVESTED",
