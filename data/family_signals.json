@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T16:21:42.040830+00:00",
+  "generated_at_utc": "2026-12-03T16:57:33.682872+00:00",
   "ips": "claude/ips_case_study.md",
   "signals": {
     "slow_channel": {
@@ -11,12 +11,12 @@
     },
     "fast_channel": {
       "state": "clear",
-      "vix_vix3m_5d_median": 1.0,
-      "as_of": "2026-12-01"
+      "vix_vix3m_5d_median": 0.97,
+      "as_of": "2026-12-02"
     },
     "credit": {
       "state": "clear",
-      "hyg_lqd_63d_relmom": -0.0123
+      "hyg_lqd_63d_relmom": -0.0106
     },
     "canary": {
       "state": "full_defensive",
@@ -25,8 +25,8 @@
         "TLT"
       ],
       "momentum": {
-        "EWA": -0.0336,
-        "TLT": -0.0249
+        "EWA": -0.0155,
+        "TLT": -0.0269
       }
     }
   },
