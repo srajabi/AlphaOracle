@@ -1,4 +1,4 @@
-# AlphaOracle Daily - 2026-12-03
+# AlphaOracle Daily - 2026-12-04
 
 ## Signals (rules govern; everything below is commentary)
 
@@ -7,8 +7,8 @@
 | Signal | State | Detail |
 |---|---|---|
 | Trend (monthly 200dma) | risk_on | 1.18% vs SMA, as of 2026-11-30 |
-| VIX term structure | clear | ratio 0.97 |
-| Credit (HYG/LQD 63d) | clear | -0.0106 |
+| VIX term structure | clear | ratio 0.927 |
+| Credit (HYG/LQD 63d) | clear | -0.011 |
 | Canary breadth | full_defensive | negative: ['EWA', 'TLT'] |
 
 ## Thesis Sentinel
