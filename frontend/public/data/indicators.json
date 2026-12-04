@@ -4,7 +4,7 @@
     "value": "Bull Quiet",
     "regime": "Bull Quiet",
     "confidence": "high",
-    "interpretation": "Bull Quiet regime. Risk: Risk On | Dollar: Strong Dollar | Rates: Rising Rates",
+    "interpretation": "Bull Quiet regime. Risk: Risk On | Dollar: Strong Dollar",
     "components": {
       "risk_sentiment": {
         "name": "Risk Sentiment",
@@ -13,12 +13,12 @@
         "interpretation": "Strong risk-on: Equities rising, volatility low and falling",
         "components": {
           "spy_trend": "uptrend",
-          "spy_price": 738.8599853515625,
+          "spy_price": 739.1799926757812,
           "vix_level": "normal",
-          "vix_value": 18.3799991607666,
+          "vix_value": 18.459999084472656,
           "vix_trend": "falling"
         },
-        "timestamp": "2026-12-03T20:40:44.523440"
+        "timestamp": "2026-12-04T22:14:49.599605"
       },
       "dollar_strength": {
         "name": "Dollar Strength",
@@ -26,33 +26,33 @@
         "signal": "strong_dollar",
         "interpretation": "Dollar strengthening: Headwind for commodities and international assets",
         "components": {
-          "uup_price": 29.959999084472656,
+          "uup_price": 30.040000915527344,
           "trend": "strong_uptrend",
-          "momentum": 3.2747288800260677,
+          "momentum": 3.944641218147682,
           "smas": {
-            "sma20": 29.486999893188475,
-            "sma50": 29.1553999710083,
-            "sma200": 28.200350017547606
+            "sma20": 29.54399995803833,
+            "sma50": 29.183199996948243,
+            "sma200": 28.215150022506712
           }
         },
-        "timestamp": "2026-12-03T20:40:44.526195"
+        "timestamp": "2026-12-04T22:14:49.601593"
       },
       "real_rates": {
         "name": "Real Rates",
-        "value": "rising_rates",
-        "signal": "rising_rates",
-        "interpretation": "Rates rising: Headwind for growth stocks, favor value/financials",
+        "value": "stable_rates",
+        "signal": "stable_rates",
+        "interpretation": "Rates stable: Neutral environment",
         "components": {
-          "tlt_price": 79.80000305175781,
-          "trend": "downtrend",
-          "momentum": -1.6150875955320387,
+          "tlt_price": 79.87000274658203,
+          "trend": "neutral",
+          "momentum": -2.311643028701582,
           "smas": {
-            "sma20": 80.86499938964843,
-            "sma50": 79.82426940917969,
-            "sma200": 82.46502643585205
+            "sma20": 80.77049942016602,
+            "sma50": 79.82564178466797,
+            "sma200": 82.43198051452637
           }
         },
-        "timestamp": "2026-12-03T20:40:44.528785"
+        "timestamp": "2026-12-04T22:14:49.603446"
       },
       "commodity_strength": {
         "name": "Commodity Strength",
@@ -62,30 +62,30 @@
         "components": {
           "gld": {
             "name": "Gold",
-            "price": 335.4100036621094,
+            "price": 342.82000732421875,
             "trend": "downtrend",
-            "momentum": -6.638647624341754,
+            "momentum": -7.965310125914405,
             "signal": "strong_negative"
           },
           "slv": {
             "name": "Silver",
-            "price": 40.25,
+            "price": 41.529998779296875,
             "trend": "downtrend",
-            "momentum": -10.236396380393376,
+            "momentum": -11.938085424790723,
             "signal": "strong_negative"
           },
           "xle": {
             "name": "Energy",
-            "price": 63.63999938964844,
+            "price": 62.83000183105469,
             "trend": "uptrend",
-            "momentum": -4.559089534514261,
+            "momentum": -1.0862698704918738,
             "signal": "negative"
           }
         },
-        "timestamp": "2026-12-03T20:40:44.536361"
+        "timestamp": "2026-12-04T22:14:49.608824"
       }
     },
-    "timestamp": "2026-12-03T20:40:44.536386"
+    "timestamp": "2026-12-04T22:14:49.608848"
   },
   "indicators": {
     "risk_sentiment": {
@@ -95,12 +95,12 @@
       "interpretation": "Strong risk-on: Equities rising, volatility low and falling",
       "components": {
         "spy_trend": "uptrend",
-        "spy_price": 738.8599853515625,
+        "spy_price": 739.1799926757812,
         "vix_level": "normal",
-        "vix_value": 18.3799991607666,
+        "vix_value": 18.459999084472656,
         "vix_trend": "falling"
       },
-      "timestamp": "2026-12-03T20:40:44.523440"
+      "timestamp": "2026-12-04T22:14:49.599605"
     },
     "dollar_strength": {
       "name": "Dollar Strength",
@@ -108,33 +108,33 @@
       "signal": "strong_dollar",
       "interpretation": "Dollar strengthening: Headwind for commodities and international assets",
       "components": {
-        "uup_price": 29.959999084472656,
+        "uup_price": 30.040000915527344,
         "trend": "strong_uptrend",
-        "momentum": 3.2747288800260677,
+        "momentum": 3.944641218147682,
         "smas": {
-          "sma20": 29.486999893188475,
-          "sma50": 29.1553999710083,
-          "sma200": 28.200350017547606
+          "sma20": 29.54399995803833,
+          "sma50": 29.183199996948243,
+          "sma200": 28.215150022506712
         }
       },
-      "timestamp": "2026-12-03T20:40:44.526195"
+      "timestamp": "2026-12-04T22:14:49.601593"
     },
     "real_rates": {
       "name": "Real Rates",
-      "value": "rising_rates",
-      "signal": "rising_rates",
-      "interpretation": "Rates rising: Headwind for growth stocks, favor value/financials",
+      "value": "stable_rates",
+      "signal": "stable_rates",
+      "interpretation": "Rates stable: Neutral environment",
       "components": {
-        "tlt_price": 79.80000305175781,
-        "trend": "downtrend",
-        "momentum": -1.6150875955320387,
+        "tlt_price": 79.87000274658203,
+        "trend": "neutral",
+        "momentum": -2.311643028701582,
         "smas": {
-          "sma20": 80.86499938964843,
-          "sma50": 79.82426940917969,
-          "sma200": 82.46502643585205
+          "sma20": 80.77049942016602,
+          "sma50": 79.82564178466797,
+          "sma200": 82.43198051452637
         }
       },
-      "timestamp": "2026-12-03T20:40:44.528785"
+      "timestamp": "2026-12-04T22:14:49.603446"
     },
     "commodity_strength": {
       "name": "Commodity Strength",
@@ -144,31 +144,31 @@
       "components": {
         "gld": {
           "name": "Gold",
-          "price": 335.4100036621094,
+          "price": 342.82000732421875,
           "trend": "downtrend",
-          "momentum": -6.638647624341754,
+          "momentum": -7.965310125914405,
           "signal": "strong_negative"
         },
         "slv": {
           "name": "Silver",
-          "price": 40.25,
+          "price": 41.529998779296875,
           "trend": "downtrend",
-          "momentum": -10.236396380393376,
+          "momentum": -11.938085424790723,
           "signal": "strong_negative"
         },
         "xle": {
           "name": "Energy",
-          "price": 63.63999938964844,
+          "price": 62.83000183105469,
           "trend": "uptrend",
-          "momentum": -4.559089534514261,
+          "momentum": -1.0862698704918738,
           "signal": "negative"
         }
       },
-      "timestamp": "2026-12-03T20:40:44.536361"
+      "timestamp": "2026-12-04T22:14:49.608824"
     }
   },
   "metadata": {
-    "generated_at": "2026-12-03T20:40:44.536389",
+    "generated_at": "2026-12-04T22:14:49.608851",
     "data_source": "EOD historical data",
     "lookback_days": 250
   }

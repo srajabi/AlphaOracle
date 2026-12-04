@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-03T20:41:21.164586+00:00",
+  "generated_at_utc": "2026-12-04T22:15:28.739764+00:00",
   "accounts": {
     "dev": {
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 195,
+        "observations": 196,
         "total_return": -0.12815,
-        "annualized_return": -0.162408,
-        "sharpe": -1.944426,
+        "annualized_return": -0.161651,
+        "sharpe": -1.939385,
         "max_dd": -0.12815,
         "current_dd": -0.12815
       },
@@ -21,12 +21,12 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 181,
-        "total_return": -0.012185,
-        "annualized_return": -0.016924,
-        "sharpe": 0.088568,
+        "observations": 182,
+        "total_return": -0.004855,
+        "annualized_return": -0.006716,
+        "sharpe": 0.123481,
         "max_dd": -0.253739,
-        "current_dd": -0.105696
+        "current_dd": -0.099061
       },
       "vs_expectation": {
         "status": "insufficient_history",
@@ -37,10 +37,10 @@
       "ok": true,
       "strategy": "reddit_200sma_tqqq",
       "metrics": {
-        "observations": 181,
+        "observations": 182,
         "total_return": 0.225541,
-        "annualized_return": 0.32732,
-        "sharpe": 0.854527,
+        "annualized_return": 0.325257,
+        "sharpe": 0.85217,
         "max_dd": -0.600824,
         "current_dd": -0.471151
       },
@@ -58,12 +58,12 @@
       "ok": true,
       "strategy": "dual_momentum_rotation",
       "metrics": {
-        "observations": 181,
-        "total_return": -0.008087,
-        "annualized_return": -0.011242,
-        "sharpe": 0.312612,
+        "observations": 182,
+        "total_return": -0.006689,
+        "annualized_return": -0.00925,
+        "sharpe": 0.314708,
         "max_dd": -0.441345,
-        "current_dd": -0.214521
+        "current_dd": -0.213413
       },
       "vs_expectation": {
         "status": "on_script",
@@ -79,12 +79,12 @@
       "ok": true,
       "strategy": "sector_momentum_top3_filtered",
       "metrics": {
-        "observations": 181,
-        "total_return": 0.120249,
-        "annualized_return": 0.171276,
-        "sharpe": 0.864515,
+        "observations": 182,
+        "total_return": 0.103637,
+        "annualized_return": 0.146299,
+        "sharpe": 0.760133,
         "max_dd": -0.084649,
-        "current_dd": -0.025731
+        "current_dd": -0.040179
       },
       "vs_expectation": {
         "status": "on_script",
@@ -100,10 +100,10 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 181,
+        "observations": 182,
         "total_return": -0.00243,
-        "annualized_return": -0.003381,
-        "sharpe": -0.046514,
+        "annualized_return": -0.003363,
+        "sharpe": -0.046386,
         "max_dd": -0.039402,
         "current_dd": -0.004536
       },
