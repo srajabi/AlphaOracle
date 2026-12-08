@@ -1,4 +1,4 @@
-# AlphaOracle Daily - 2026-12-05
+# AlphaOracle Daily - 2026-12-08
 
 ## Signals (rules govern; everything below is commentary)
 
@@ -8,7 +8,7 @@
 |---|---|---|
 | Trend (monthly 200dma) | risk_on | 1.18% vs SMA, as of 2026-11-30 |
 | VIX term structure | clear | ratio 0.927 |
-| Credit (HYG/LQD 63d) | clear | -0.0129 |
+| Credit (HYG/LQD 63d) | clear | -0.0146 |
 | Canary breadth | full_defensive | negative: ['EWA', 'TLT'] |
 
 ## Thesis Sentinel
@@ -151,7 +151,7 @@ The prevailing market conditions and quantitative signals strongly advocate for 
 | dev | insufficient_history |
 | prod_1 | insufficient_history |
 | prod_2 | on_script |
-| prod_3 | on_script |
+| prod_3 | watch |
 | prod_4 | on_script |
 | prod_5 | insufficient_history |
 
