@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-08T06:52:50.821837+00:00",
+  "generated_at_utc": "2026-12-09T01:03:48.167201+00:00",
   "accounts": {
     "dev": {
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 197,
+        "observations": 198,
         "total_return": -0.12815,
-        "annualized_return": -0.1609,
-        "sharpe": -1.934383,
+        "annualized_return": -0.160156,
+        "sharpe": -1.92942,
         "max_dd": -0.12815,
         "current_dd": -0.12815
       },
@@ -21,12 +21,12 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 183,
-        "total_return": -0.011327,
-        "annualized_return": -0.015564,
-        "sharpe": 0.092351,
+        "observations": 184,
+        "total_return": -0.037878,
+        "annualized_return": -0.05151,
+        "sharpe": -0.034341,
         "max_dd": -0.253739,
-        "current_dd": -0.104919
+        "current_dd": -0.128957
       },
       "vs_expectation": {
         "status": "insufficient_history",
@@ -37,10 +37,10 @@
       "ok": true,
       "strategy": "reddit_200sma_tqqq",
       "metrics": {
-        "observations": 183,
+        "observations": 184,
         "total_return": 0.225541,
-        "annualized_return": 0.323219,
-        "sharpe": 0.849832,
+        "annualized_return": 0.321206,
+        "sharpe": 0.847512,
         "max_dd": -0.600824,
         "current_dd": -0.471151
       },
@@ -58,17 +58,17 @@
       "ok": true,
       "strategy": "dual_momentum_rotation",
       "metrics": {
-        "observations": 183,
-        "total_return": -0.055196,
-        "annualized_return": -0.075207,
-        "sharpe": 0.21089,
+        "observations": 184,
+        "total_return": -0.085524,
+        "annualized_return": -0.115245,
+        "sharpe": 0.143381,
         "max_dd": -0.441345,
-        "current_dd": -0.251825
+        "current_dd": -0.275841
       },
       "vs_expectation": {
         "status": "watch",
         "breaches": [
-          "sharpe 0.21 < band low 0.31"
+          "sharpe 0.14 < band low 0.31"
         ],
         "expected_sharpe_band": [
           0.3063,
@@ -81,12 +81,12 @@
       "ok": true,
       "strategy": "sector_momentum_top3_filtered",
       "metrics": {
-        "observations": 183,
-        "total_return": 0.130364,
-        "annualized_return": 0.183816,
-        "sharpe": 0.91075,
+        "observations": 184,
+        "total_return": 0.096704,
+        "annualized_return": 0.134763,
+        "sharpe": 0.702737,
         "max_dd": -0.084649,
-        "current_dd": -0.016935
+        "current_dd": -0.046208
       },
       "vs_expectation": {
         "status": "on_script",
@@ -102,10 +102,10 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 183,
+        "observations": 184,
         "total_return": -0.00243,
-        "annualized_return": -0.003344,
-        "sharpe": -0.046259,
+        "annualized_return": -0.003326,
+        "sharpe": -0.046133,
         "max_dd": -0.039402,
         "current_dd": -0.004536
       },
