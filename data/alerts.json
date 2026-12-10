@@ -1,14 +1,23 @@
 {
-  "generated_at_utc": "2026-12-09T05:00:02.484221+00:00",
-  "tier": "NONE",
-  "alerts": [],
+  "generated_at_utc": "2026-12-10T05:21:23.651191+00:00",
+  "tier": "INFO",
+  "alerts": [
+    {
+      "key": "signal:credit",
+      "label": "Credit (HYG/LQD 63d)",
+      "from": "clear",
+      "to": "stress",
+      "tier": "INFO",
+      "detail": "hyg_lqd_63d_relmom=-0.0202"
+    }
+  ],
   "states": {
     "mandate:P_sleeve": "SLEEVE_INVESTED",
     "mandate:Y_core_sleeve": "SLEEVE_INVESTED",
     "mandate:Y_satellite": "see registered champion state (canary signal above for canary_daa_*)",
     "signal:slow_channel": "risk_on",
     "signal:fast_channel": "clear",
-    "signal:credit": "clear",
+    "signal:credit": "stress",
     "signal:canary": "full_defensive"
   }
 }
