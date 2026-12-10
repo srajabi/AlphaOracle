@@ -1,16 +1,7 @@
 {
-  "generated_at_utc": "2026-12-10T05:21:23.651191+00:00",
-  "tier": "INFO",
-  "alerts": [
-    {
-      "key": "signal:credit",
-      "label": "Credit (HYG/LQD 63d)",
-      "from": "clear",
-      "to": "stress",
-      "tier": "INFO",
-      "detail": "hyg_lqd_63d_relmom=-0.0202"
-    }
-  ],
+  "generated_at_utc": "2026-12-10T09:00:02.712508+00:00",
+  "tier": "NONE",
+  "alerts": [],
   "states": {
     "mandate:P_sleeve": "SLEEVE_INVESTED",
     "mandate:Y_core_sleeve": "SLEEVE_INVESTED",
