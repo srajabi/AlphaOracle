@@ -1,16 +1,7 @@
 {
-  "generated_at_utc": "2026-12-11T07:22:41.610954+00:00",
-  "tier": "INFO",
-  "alerts": [
-    {
-      "key": "signal:canary",
-      "label": "Canary breadth",
-      "from": "full_defensive",
-      "to": "half_defensive",
-      "tier": "INFO",
-      "detail": "negative=EWA"
-    }
-  ],
+  "generated_at_utc": "2026-12-11T10:32:37.355393+00:00",
+  "tier": "NONE",
+  "alerts": [],
   "states": {
     "mandate:P_sleeve": "SLEEVE_INVESTED",
     "mandate:Y_core_sleeve": "SLEEVE_INVESTED",
