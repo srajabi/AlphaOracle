@@ -152,7 +152,7 @@ The prevailing market conditions and quantitative signals strongly advocate for 
 | prod_1 | insufficient_history |
 | prod_2 | on_script |
 | prod_3 | watch |
-| prod_4 | on_script |
+| prod_4 | watch |
 | prod_5 | insufficient_history |
 
 ---
