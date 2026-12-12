@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-12T07:18:58.500707+00:00",
+  "last_updated_utc": "2026-12-12T10:43:40.433427+00:00",
   "accounts": {
     "dev": {
       "account_id": "dev",
@@ -7,7 +7,7 @@
       "strategy": "Advanced LLM Strategy",
       "frequency": "2x Daily (10 AM & 3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-12T07:18:56.805113+00:00",
+      "last_updated_utc": "2026-12-12T10:43:39.353810+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -25,7 +25,7 @@
       "strategy": "Standard LLM Strategy",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-12T07:18:57.086674+00:00",
+      "last_updated_utc": "2026-12-12T10:43:39.515067+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -196,7 +196,7 @@
       "strategy": "TQQQ Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-12T07:18:57.377929+00:00",
+      "last_updated_utc": "2026-12-12T10:43:39.694632+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -214,7 +214,7 @@
       "strategy": "Dual Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-12T07:18:57.656318+00:00",
+      "last_updated_utc": "2026-12-12T10:43:39.828691+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -241,15 +241,15 @@
       "strategy": "Sector Rotation",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-12T07:18:57.932122+00:00",
+      "last_updated_utc": "2026-12-12T10:43:40.005999+00:00",
       "ok": true,
       "error": "",
       "account": {
         "status": "ACTIVE",
-        "cash": 99305.63,
+        "cash": 99297.08,
         "equity": 0,
-        "buying_power": 397222.52,
-        "portfolio_value": 99305.63
+        "buying_power": 19267.0,
+        "portfolio_value": 99297.08
       },
       "positions": []
     },
@@ -259,7 +259,7 @@
       "strategy": "Mean Reversion",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-12T07:18:58.208142+00:00",
+      "last_updated_utc": "2026-12-12T10:43:40.120018+00:00",
       "ok": true,
       "error": "",
       "account": {
