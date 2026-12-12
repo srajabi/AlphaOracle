@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T07:18:14.305194+00:00",
+  "generated_at_utc": "2026-12-12T10:42:27.660584+00:00",
   "covered_calls": [],
   "cash_secured_puts": [
     {
@@ -110,7 +110,7 @@
         "ask": 2.79,
         "mid_price": 2.71,
         "implied_volatility": 0.392,
-        "open_interest": 5477,
+        "open_interest": 5232,
         "volume": 314,
         "spread_pct": 0.059,
         "moneyness_pct": 0.0689
@@ -133,7 +133,7 @@
         "ask": 3.9,
         "mid_price": 3.75,
         "implied_volatility": 0.3849,
-        "open_interest": 329,
+        "open_interest": 250,
         "volume": 99,
         "spread_pct": 0.08,
         "moneyness_pct": 0.0689
