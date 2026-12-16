@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T07:14:01.783976+00:00",
+  "generated_at_utc": "2026-12-16T09:18:52.501212+00:00",
   "covered_calls": [],
   "cash_secured_puts": [
     {
@@ -133,7 +133,7 @@
         "ask": 0.0,
         "mid_price": 4.86,
         "implied_volatility": 0.0313,
-        "open_interest": 278,
+        "open_interest": 355,
         "volume": 434,
         "spread_pct": null,
         "moneyness_pct": 0.0524
@@ -195,17 +195,17 @@
       "contracts": 1,
       "option_type": "put",
       "contract": {
-        "contract_symbol": "CEG261231P00205000",
-        "strike": 205.0,
-        "last_price": 0.5,
+        "contract_symbol": "CEG261231P00225000",
+        "strike": 225.0,
+        "last_price": 4.8,
         "bid": 0.0,
         "ask": 0.0,
-        "mid_price": 0.5,
-        "implied_volatility": 0.125,
-        "open_interest": 141,
-        "volume": 1,
+        "mid_price": 4.8,
+        "implied_volatility": 0.0625,
+        "open_interest": 130,
+        "volume": 7,
         "spread_pct": null,
-        "moneyness_pct": 0.1303
+        "moneyness_pct": 0.0454
       },
       "rationale": "Get paid to enter a desired position below spot using a moderately OTM put."
     },
@@ -248,7 +248,7 @@
         "ask": 0.0,
         "mid_price": 4.75,
         "implied_volatility": 0.0625,
-        "open_interest": 129,
+        "open_interest": 147,
         "volume": 34,
         "spread_pct": null,
         "moneyness_pct": 0.0543

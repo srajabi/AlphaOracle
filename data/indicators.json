@@ -18,7 +18,7 @@
           "vix_value": 24.610000610351562,
           "vix_trend": "rising"
         },
-        "timestamp": "2026-12-16T07:14:19.697669"
+        "timestamp": "2026-12-16T09:19:18.546566"
       },
       "dollar_strength": {
         "name": "Dollar Strength",
@@ -35,7 +35,7 @@
             "sma200": 28.319550018310547
           }
         },
-        "timestamp": "2026-12-16T07:14:19.699636"
+        "timestamp": "2026-12-16T09:19:18.550690"
       },
       "real_rates": {
         "name": "Real Rates",
@@ -49,10 +49,10 @@
           "smas": {
             "sma20": 80.68668556213379,
             "sma50": 80.04130401611329,
-            "sma200": 81.92043586730956
+            "sma200": 81.92043563842773
           }
         },
-        "timestamp": "2026-12-16T07:14:19.701451"
+        "timestamp": "2026-12-16T09:19:18.554445"
       },
       "commodity_strength": {
         "name": "Commodity Strength",
@@ -82,10 +82,10 @@
             "signal": "strong_negative"
           }
         },
-        "timestamp": "2026-12-16T07:14:19.706735"
+        "timestamp": "2026-12-16T09:19:18.568097"
       }
     },
-    "timestamp": "2026-12-16T07:14:19.706759"
+    "timestamp": "2026-12-16T09:19:18.568145"
   },
   "indicators": {
     "risk_sentiment": {
@@ -100,7 +100,7 @@
         "vix_value": 24.610000610351562,
         "vix_trend": "rising"
       },
-      "timestamp": "2026-12-16T07:14:19.697669"
+      "timestamp": "2026-12-16T09:19:18.546566"
     },
     "dollar_strength": {
       "name": "Dollar Strength",
@@ -117,7 +117,7 @@
           "sma200": 28.319550018310547
         }
       },
-      "timestamp": "2026-12-16T07:14:19.699636"
+      "timestamp": "2026-12-16T09:19:18.550690"
     },
     "real_rates": {
       "name": "Real Rates",
@@ -131,10 +131,10 @@
         "smas": {
           "sma20": 80.68668556213379,
           "sma50": 80.04130401611329,
-          "sma200": 81.92043586730956
+          "sma200": 81.92043563842773
         }
       },
-      "timestamp": "2026-12-16T07:14:19.701451"
+      "timestamp": "2026-12-16T09:19:18.554445"
     },
     "commodity_strength": {
       "name": "Commodity Strength",
@@ -164,11 +164,11 @@
           "signal": "strong_negative"
         }
       },
-      "timestamp": "2026-12-16T07:14:19.706735"
+      "timestamp": "2026-12-16T09:19:18.568097"
     }
   },
   "metadata": {
-    "generated_at": "2026-12-16T07:14:19.706761",
+    "generated_at": "2026-12-16T09:19:18.568148",
     "data_source": "EOD historical data",
     "lookback_days": 250
   }
