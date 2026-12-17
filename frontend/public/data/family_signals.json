@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T01:32:53.793179+00:00",
+  "generated_at_utc": "2026-12-17T19:27:40.906961+00:00",
   "ips": "claude/ips_case_study.md",
   "signals": {
     "slow_channel": {
@@ -15,8 +15,8 @@
       "as_of": "2026-12-16"
     },
     "credit": {
-      "state": "stress",
-      "hyg_lqd_63d_relmom": -0.0243
+      "state": "clear",
+      "hyg_lqd_63d_relmom": -0.017
     },
     "canary": {
       "state": "half_defensive",
@@ -24,8 +24,8 @@
         "EWA"
       ],
       "momentum": {
-        "EWA": -0.0807,
-        "TLT": 0.0295
+        "EWA": -0.0859,
+        "TLT": 0.0183
       }
     }
   },

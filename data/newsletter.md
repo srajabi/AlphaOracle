@@ -8,7 +8,7 @@
 |---|---|---|
 | Trend (monthly 200dma) | risk_on | 1.18% vs SMA, as of 2026-11-30 |
 | VIX term structure | clear | ratio 0.982 |
-| Credit (HYG/LQD 63d) | stress | -0.0243 |
+| Credit (HYG/LQD 63d) | clear | -0.017 |
 | Canary breadth | half_defensive | negative: ['EWA'] |
 
 ## Thesis Sentinel
