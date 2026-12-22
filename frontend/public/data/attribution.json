@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-12-22T02:21:12.275033+00:00",
+  "generated_at_utc": "2026-12-22T20:38:46.203505+00:00",
   "accounts": {
     "dev": {
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 207,
+        "observations": 208,
         "total_return": -0.12815,
-        "annualized_return": -0.153759,
-        "sharpe": -1.886404,
+        "annualized_return": -0.153079,
+        "sharpe": -1.8818,
         "max_dd": -0.12815,
         "current_dd": -0.12815
       },
@@ -21,12 +21,12 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 193,
-        "total_return": -0.102613,
-        "annualized_return": -0.131828,
-        "sharpe": -0.264352,
+        "observations": 194,
+        "total_return": -0.108043,
+        "annualized_return": -0.138018,
+        "sharpe": -0.287571,
         "max_dd": -0.286749,
-        "current_dd": -0.187564
+        "current_dd": -0.19248
       },
       "vs_expectation": {
         "status": "insufficient_history",
@@ -37,10 +37,10 @@
       "ok": true,
       "strategy": "reddit_200sma_tqqq",
       "metrics": {
-        "observations": 193,
+        "observations": 194,
         "total_return": 0.225541,
-        "annualized_return": 0.304156,
-        "sharpe": 0.827461,
+        "annualized_return": 0.302372,
+        "sharpe": 0.82532,
         "max_dd": -0.600824,
         "current_dd": -0.471151
       },
@@ -58,12 +58,12 @@
       "ok": true,
       "strategy": "dual_momentum_rotation",
       "metrics": {
-        "observations": 193,
-        "total_return": -0.081792,
-        "annualized_return": -0.105435,
-        "sharpe": 0.164308,
+        "observations": 194,
+        "total_return": -0.081355,
+        "annualized_return": -0.104367,
+        "sharpe": 0.164817,
         "max_dd": -0.441345,
-        "current_dd": -0.272886
+        "current_dd": -0.27254
       },
       "vs_expectation": {
         "status": "watch",
@@ -81,17 +81,17 @@
       "ok": true,
       "strategy": "sector_momentum_top3_filtered",
       "metrics": {
-        "observations": 193,
-        "total_return": -0.086281,
-        "annualized_return": -0.111141,
-        "sharpe": -0.364497,
-        "max_dd": -0.225042,
-        "current_dd": -0.205349
+        "observations": 194,
+        "total_return": -0.113691,
+        "annualized_return": -0.145101,
+        "sharpe": -0.519876,
+        "max_dd": -0.229186,
+        "current_dd": -0.229186
       },
       "vs_expectation": {
         "status": "watch",
         "breaches": [
-          "sharpe -0.36 < band low 0.30"
+          "sharpe -0.52 < band low 0.30"
         ],
         "expected_sharpe_band": [
           0.3,
@@ -104,10 +104,10 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 193,
+        "observations": 194,
         "total_return": -0.00243,
-        "annualized_return": -0.003171,
-        "sharpe": -0.045045,
+        "annualized_return": -0.003155,
+        "sharpe": -0.044928,
         "max_dd": -0.039402,
         "current_dd": -0.004536
       },
