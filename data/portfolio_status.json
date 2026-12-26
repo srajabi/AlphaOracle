@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-25T20:19:52.702200+00:00",
+  "last_updated_utc": "2026-12-26T00:27:08.491343+00:00",
   "accounts": {
     "dev": {
       "account_id": "dev",
@@ -7,7 +7,7 @@
       "strategy": "Advanced LLM Strategy",
       "frequency": "2x Daily (10 AM & 3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-25T20:19:52.114282+00:00",
+      "last_updated_utc": "2026-12-26T00:27:07.506939+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -25,7 +25,7 @@
       "strategy": "Standard LLM Strategy",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-25T20:19:52.214618+00:00",
+      "last_updated_utc": "2026-12-26T00:27:07.644238+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -196,7 +196,7 @@
       "strategy": "TQQQ Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-25T20:19:52.319216+00:00",
+      "last_updated_utc": "2026-12-26T00:27:07.794201+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -214,7 +214,7 @@
       "strategy": "Dual Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-25T20:19:52.414488+00:00",
+      "last_updated_utc": "2026-12-26T00:27:07.991992+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -241,7 +241,7 @@
       "strategy": "Sector Rotation",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-25T20:19:52.513574+00:00",
+      "last_updated_utc": "2026-12-26T00:27:08.157026+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -284,7 +284,7 @@
       "strategy": "Mean Reversion",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2026-12-25T20:19:52.609341+00:00",
+      "last_updated_utc": "2026-12-26T00:27:08.314270+00:00",
       "ok": true,
       "error": "",
       "account": {
