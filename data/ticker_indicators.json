@@ -24,7 +24,7 @@
           }
         },
         "vs_spy": -6.383563602265086,
-        "timestamp": "2026-12-29T03:10:15.848587"
+        "timestamp": "2026-12-29T21:39:34.884764"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -38,20 +38,20 @@
           "sma20": 455.1755035400391,
           "sma50": 493.65283569335935
         },
-        "timestamp": "2026-12-29T03:10:15.850829"
+        "timestamp": "2026-12-29T21:39:34.886968"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 11026500,
-          "avg_volume_20d": 27028135,
-          "avg_volume_60d": 25824508,
-          "volume_vs_avg": -59.20362244749777,
+          "latest_volume": 11063300,
+          "avg_volume_20d": 27029975,
+          "avg_volume_60d": 25825121,
+          "volume_vs_avg": -59.07025441200001,
           "price_change_20d": -4.817323610971047
         },
-        "timestamp": "2026-12-29T03:10:15.852320"
+        "timestamp": "2026-12-29T21:39:34.888514"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -66,7 +66,7 @@
           "high_60d": 558.0719712336797,
           "low_60d": 418.6700134277344
         },
-        "timestamp": "2026-12-29T03:10:15.859181"
+        "timestamp": "2026-12-29T21:39:34.895303"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -78,9 +78,9 @@
           "20d": -5.908490363510577,
           "60d": -9.39433542312721
         },
-        "timestamp": "2026-12-29T03:10:15.860486"
+        "timestamp": "2026-12-29T21:39:34.896761"
       },
-      "timestamp": "2026-12-29T03:10:15.860500"
+      "timestamp": "2026-12-29T21:39:34.896776"
     },
     "AAPL": {
       "ticker": "AAPL",
@@ -106,7 +106,7 @@
           }
         },
         "vs_spy": 7.1586278835443,
-        "timestamp": "2026-12-29T03:10:15.863016"
+        "timestamp": "2026-12-29T21:39:34.899348"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -120,20 +120,20 @@
           "sma20": 342.677001953125,
           "sma50": 345.62426025390624
         },
-        "timestamp": "2026-12-29T03:10:15.864697"
+        "timestamp": "2026-12-29T21:39:34.901180"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 22979000,
-          "avg_volume_20d": 43183000,
-          "avg_volume_60d": 44138218,
-          "volume_vs_avg": -46.786930041914644,
+          "latest_volume": 22996200,
+          "avg_volume_20d": 43183860,
+          "avg_volume_60d": 44138505,
+          "volume_vs_avg": -46.74816007647301,
           "price_change_20d": -2.8926526085805038
         },
-        "timestamp": "2026-12-29T03:10:15.865920"
+        "timestamp": "2026-12-29T21:39:34.902465"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -148,7 +148,7 @@
           "high_60d": 360.8299865722656,
           "low_60d": 323.20001220703125
         },
-        "timestamp": "2026-12-29T03:10:15.872765"
+        "timestamp": "2026-12-29T21:39:34.909351"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -160,9 +160,9 @@
           "20d": -4.122273226711625,
           "60d": 4.147856062682176
         },
-        "timestamp": "2026-12-29T03:10:15.874203"
+        "timestamp": "2026-12-29T21:39:34.910929"
       },
-      "timestamp": "2026-12-29T03:10:15.874210"
+      "timestamp": "2026-12-29T21:39:34.910936"
     },
     "AMZN": {
       "ticker": "AMZN",
@@ -188,7 +188,7 @@
           }
         },
         "vs_spy": 13.408392278347947,
-        "timestamp": "2026-12-29T03:10:15.876789"
+        "timestamp": "2026-12-29T21:39:34.913555"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -202,20 +202,20 @@
           "sma20": 260.6849967956543,
           "sma50": 258.083798828125
         },
-        "timestamp": "2026-12-29T03:10:15.878620"
+        "timestamp": "2026-12-29T21:39:34.915435"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 21291700,
-          "avg_volume_20d": 39825225,
-          "avg_volume_60d": 43464466,
-          "volume_vs_avg": -46.537150763115584,
+          "latest_volume": 21316400,
+          "avg_volume_20d": 39826460,
+          "avg_volume_60d": 43464878,
+          "volume_vs_avg": -46.47678955146905,
           "price_change_20d": 5.913279310510777
         },
-        "timestamp": "2026-12-29T03:10:15.879877"
+        "timestamp": "2026-12-29T21:39:34.916769"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -230,7 +230,7 @@
           "high_60d": 275.6000061035156,
           "low_60d": 229.36000061035156
         },
-        "timestamp": "2026-12-29T03:10:15.886936"
+        "timestamp": "2026-12-29T21:39:34.923478"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -242,9 +242,9 @@
           "20d": 7.83882174188939,
           "60d": 10.397620457485823
         },
-        "timestamp": "2026-12-29T03:10:15.888172"
+        "timestamp": "2026-12-29T21:39:34.925287"
       },
-      "timestamp": "2026-12-29T03:10:15.888178"
+      "timestamp": "2026-12-29T21:39:34.925296"
     },
     "META": {
       "ticker": "META",
@@ -270,7 +270,7 @@
           }
         },
         "vs_spy": 3.525608223614196,
-        "timestamp": "2026-12-29T03:10:15.890463"
+        "timestamp": "2026-12-29T21:39:34.927950"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -284,20 +284,20 @@
           "sma20": 676.8425140380859,
           "sma50": 648.3597473144531
         },
-        "timestamp": "2026-12-29T03:10:15.892028"
+        "timestamp": "2026-12-29T21:39:34.929800"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "weak_uptrend",
         "interpretation": "Volume decreasing on uptrend (weak/exhaustion)",
         "components": {
-          "latest_volume": 8693300,
-          "avg_volume_20d": 13969835,
-          "avg_volume_60d": 17928981,
-          "volume_vs_avg": -37.770918554156154,
+          "latest_volume": 8710400,
+          "avg_volume_20d": 13970690,
+          "avg_volume_60d": 17929266,
+          "volume_vs_avg": -37.65232783778038,
           "price_change_20d": 15.185784300679872
         },
-        "timestamp": "2026-12-29T03:10:15.893213"
+        "timestamp": "2026-12-29T21:39:34.931079"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -312,7 +312,7 @@
           "high_60d": 770.6809235298438,
           "low_60d": 558.2532368873949
         },
-        "timestamp": "2026-12-29T03:10:15.899586"
+        "timestamp": "2026-12-29T21:39:34.937598"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -324,9 +324,9 @@
           "20d": 16.011716022418156,
           "60d": 0.5148364027520724
         },
-        "timestamp": "2026-12-29T03:10:15.900722"
+        "timestamp": "2026-12-29T21:39:34.938845"
       },
-      "timestamp": "2026-12-29T03:10:15.900728"
+      "timestamp": "2026-12-29T21:39:34.938851"
     },
     "NFLX": {
       "ticker": "NFLX",
@@ -352,7 +352,7 @@
           }
         },
         "vs_spy": -1.779206179269433,
-        "timestamp": "2026-12-29T03:10:15.902971"
+        "timestamp": "2026-12-29T21:39:34.941218"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -366,20 +366,20 @@
           "sma20": 61.080999565124515,
           "sma50": 62.23259979248047
         },
-        "timestamp": "2026-12-29T03:10:15.904504"
+        "timestamp": "2026-12-29T21:39:34.942902"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 26676600,
-          "avg_volume_20d": 40547105,
-          "avg_volume_60d": 41305781,
-          "volume_vs_avg": -34.20837319951696,
+          "latest_volume": 26724600,
+          "avg_volume_20d": 40549505,
+          "avg_volume_60d": 41306581,
+          "volume_vs_avg": -34.093893377983285,
           "price_change_20d": 4.904184074810192
         },
-        "timestamp": "2026-12-29T03:10:15.905700"
+        "timestamp": "2026-12-29T21:39:34.944138"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -394,7 +394,7 @@
           "high_60d": 73.06999969482422,
           "low_60d": 56.560001373291016
         },
-        "timestamp": "2026-12-29T03:10:15.912614"
+        "timestamp": "2026-12-29T21:39:34.951086"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -406,9 +406,9 @@
           "20d": 6.023302397117436,
           "60d": -4.789978000131557
         },
-        "timestamp": "2026-12-29T03:10:15.913791"
+        "timestamp": "2026-12-29T21:39:34.952320"
       },
-      "timestamp": "2026-12-29T03:10:15.913798"
+      "timestamp": "2026-12-29T21:39:34.952326"
     },
     "GOOGL": {
       "ticker": "GOOGL",
@@ -434,7 +434,7 @@
           }
         },
         "vs_spy": -11.137802288674182,
-        "timestamp": "2026-12-29T03:10:15.916102"
+        "timestamp": "2026-12-29T21:39:34.954684"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -448,20 +448,20 @@
           "sma20": 283.42758026123045,
           "sma50": 291.2825817871094
         },
-        "timestamp": "2026-12-29T03:10:15.917655"
+        "timestamp": "2026-12-29T21:39:34.956376"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 17022400,
-          "avg_volume_20d": 33929380,
-          "avg_volume_60d": 34819638,
-          "volume_vs_avg": -49.829911421900434,
+          "latest_volume": 17073300,
+          "avg_volume_20d": 33931925,
+          "avg_volume_60d": 34820486,
+          "volume_vs_avg": -49.683668109015336,
           "price_change_20d": -1.6181538183593802
         },
-        "timestamp": "2026-12-29T03:10:15.918877"
+        "timestamp": "2026-12-29T21:39:34.957640"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -476,7 +476,7 @@
           "high_60d": 359.1229539797322,
           "low_60d": 259.0
         },
-        "timestamp": "2026-12-29T03:10:15.925220"
+        "timestamp": "2026-12-29T21:39:34.964135"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -488,9 +488,9 @@
           "20d": 5.609487296599869,
           "60d": -14.148574109536305
         },
-        "timestamp": "2026-12-29T03:10:15.926403"
+        "timestamp": "2026-12-29T21:39:34.965371"
       },
-      "timestamp": "2026-12-29T03:10:15.926409"
+      "timestamp": "2026-12-29T21:39:34.965377"
     },
     "NVDA": {
       "ticker": "NVDA",
@@ -516,7 +516,7 @@
           }
         },
         "vs_spy": -35.44685466718879,
-        "timestamp": "2026-12-29T03:10:15.928684"
+        "timestamp": "2026-12-29T21:39:34.967718"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -530,20 +530,20 @@
           "sma20": 137.12232971191406,
           "sma50": 165.51585586547853
         },
-        "timestamp": "2026-12-29T03:10:15.930228"
+        "timestamp": "2026-12-29T21:39:34.969412"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 140549200,
-          "avg_volume_20d": 260948325,
-          "avg_volume_60d": 238915290,
-          "volume_vs_avg": -46.139067955312605,
+          "latest_volume": 141822800,
+          "avg_volume_20d": 261012005,
+          "avg_volume_60d": 238936516,
+          "volume_vs_avg": -45.66426168788673,
           "price_change_20d": -6.86547719375441
         },
-        "timestamp": "2026-12-29T03:10:15.931470"
+        "timestamp": "2026-12-29T21:39:34.970728"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -558,7 +558,7 @@
           "high_60d": 242.98164517380607,
           "low_60d": 118.25
         },
-        "timestamp": "2026-12-29T03:10:15.937888"
+        "timestamp": "2026-12-29T21:39:34.977253"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -570,9 +570,9 @@
           "20d": -5.5905918435223745,
           "60d": -38.45762648805091
         },
-        "timestamp": "2026-12-29T03:10:15.939084"
+        "timestamp": "2026-12-29T21:39:34.978754"
       },
-      "timestamp": "2026-12-29T03:10:15.939090"
+      "timestamp": "2026-12-29T21:39:34.978761"
     },
     "TSM": {
       "ticker": "TSM",
@@ -598,7 +598,7 @@
           }
         },
         "vs_spy": -20.962693866707447,
-        "timestamp": "2026-12-29T03:10:15.941563"
+        "timestamp": "2026-12-29T21:39:34.981256"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -612,20 +612,20 @@
           "sma20": 347.61070709228517,
           "sma50": 373.60939331054686
         },
-        "timestamp": "2026-12-29T03:10:15.943243"
+        "timestamp": "2026-12-29T21:39:34.983033"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 8292200,
-          "avg_volume_20d": 12756680,
-          "avg_volume_60d": 14484115,
-          "volume_vs_avg": -34.997193627182,
+          "latest_volume": 8317600,
+          "avg_volume_20d": 12757950,
+          "avg_volume_60d": 14484538,
+          "volume_vs_avg": -34.80457283497741,
           "price_change_20d": -4.449231375062579
         },
-        "timestamp": "2026-12-29T03:10:15.944481"
+        "timestamp": "2026-12-29T21:39:34.984304"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -640,7 +640,7 @@
           "high_60d": 485.9566072871098,
           "low_60d": 317.29998779296875
         },
-        "timestamp": "2026-12-29T03:10:15.950804"
+        "timestamp": "2026-12-29T21:39:34.991144"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -652,9 +652,9 @@
           "20d": -1.1960614435597705,
           "60d": -23.973465687569572
         },
-        "timestamp": "2026-12-29T03:10:15.951999"
+        "timestamp": "2026-12-29T21:39:34.992687"
       },
-      "timestamp": "2026-12-29T03:10:15.952005"
+      "timestamp": "2026-12-29T21:39:34.992696"
     },
     "AVGO": {
       "ticker": "AVGO",
@@ -680,7 +680,7 @@
           }
         },
         "vs_spy": 20.82750707351161,
-        "timestamp": "2026-12-29T03:10:15.954269"
+        "timestamp": "2026-12-29T21:39:34.995217"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -694,20 +694,20 @@
           "sma20": 355.0087692260742,
           "sma50": 338.75797607421873
         },
-        "timestamp": "2026-12-29T03:10:15.955806"
+        "timestamp": "2026-12-29T21:39:34.997705"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 15866900,
-          "avg_volume_20d": 33721835,
-          "avg_volume_60d": 29246953,
-          "volume_vs_avg": -52.947696944724385,
+          "latest_volume": 15926100,
+          "avg_volume_20d": 33724795,
+          "avg_volume_60d": 29247940,
+          "volume_vs_avg": -52.776288187963786,
           "price_change_20d": 24.84287876719509
         },
-        "timestamp": "2026-12-29T03:10:15.957001"
+        "timestamp": "2026-12-29T21:39:34.999302"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -722,7 +722,7 @@
           "high_60d": 404.6499938964844,
           "low_60d": 277.48816381263833
         },
-        "timestamp": "2026-12-29T03:10:15.963414"
+        "timestamp": "2026-12-29T21:39:35.005952"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -734,9 +734,9 @@
           "20d": 29.623304348813463,
           "60d": 17.816735252649487
         },
-        "timestamp": "2026-12-29T03:10:15.964604"
+        "timestamp": "2026-12-29T21:39:35.007352"
       },
-      "timestamp": "2026-12-29T03:10:15.964610"
+      "timestamp": "2026-12-29T21:39:35.007359"
     },
     "AMD": {
       "ticker": "AMD",
@@ -762,7 +762,7 @@
           }
         },
         "vs_spy": -18.362229293319707,
-        "timestamp": "2026-12-29T03:10:15.966858"
+        "timestamp": "2026-12-29T21:39:35.009839"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -776,20 +776,20 @@
           "sma20": 456.8110046386719,
           "sma50": 483.88240112304686
         },
-        "timestamp": "2026-12-29T03:10:15.968406"
+        "timestamp": "2026-12-29T21:39:35.011611"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 14700800,
-          "avg_volume_20d": 24468320,
-          "avg_volume_60d": 30457490,
-          "volume_vs_avg": -39.919046342372496,
+          "latest_volume": 14774800,
+          "avg_volume_20d": 24472020,
+          "avg_volume_60d": 30458723,
+          "volume_vs_avg": -39.62574401295848,
           "price_change_20d": 13.17266030770834
         },
-        "timestamp": "2026-12-29T03:10:15.969632"
+        "timestamp": "2026-12-29T21:39:35.012909"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -804,7 +804,7 @@
           "high_60d": 658.52001953125,
           "low_60d": 370.3999938964844
         },
-        "timestamp": "2026-12-29T03:10:15.976078"
+        "timestamp": "2026-12-29T21:39:35.019456"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -816,9 +816,9 @@
           "20d": 14.036367630492762,
           "60d": -21.373001114181832
         },
-        "timestamp": "2026-12-29T03:10:15.977272"
+        "timestamp": "2026-12-29T21:39:35.021072"
       },
-      "timestamp": "2026-12-29T03:10:15.977278"
+      "timestamp": "2026-12-29T21:39:35.021081"
     },
     "MU": {
       "ticker": "MU",
@@ -844,7 +844,7 @@
           }
         },
         "vs_spy": -28.96193296694991,
-        "timestamp": "2026-12-29T03:10:15.979558"
+        "timestamp": "2026-12-29T21:39:35.023838"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -858,20 +858,20 @@
           "sma20": 748.9035858154297,
           "sma50": 772.3919299316407
         },
-        "timestamp": "2026-12-29T03:10:15.981113"
+        "timestamp": "2026-12-29T21:39:35.025750"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 24139400,
-          "avg_volume_20d": 37659845,
-          "avg_volume_60d": 33619206,
-          "volume_vs_avg": -35.90148870766727,
+          "latest_volume": 24320000,
+          "avg_volume_20d": 37668875,
+          "avg_volume_60d": 33622216,
+          "volume_vs_avg": -35.43741351447316,
           "price_change_20d": 8.102895909158626
         },
-        "timestamp": "2026-12-29T03:10:15.982336"
+        "timestamp": "2026-12-29T21:39:35.027112"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -886,7 +886,7 @@
           "high_60d": 1107.6070314697668,
           "low_60d": 548.0218910290769
         },
-        "timestamp": "2026-12-29T03:10:15.988823"
+        "timestamp": "2026-12-29T21:39:35.033854"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -898,9 +898,9 @@
           "20d": 15.373249900118303,
           "60d": -31.972704787812035
         },
-        "timestamp": "2026-12-29T03:10:15.990141"
+        "timestamp": "2026-12-29T21:39:35.035498"
       },
-      "timestamp": "2026-12-29T03:10:15.990147"
+      "timestamp": "2026-12-29T21:39:35.035505"
     },
     "KLAC": {
       "ticker": "KLAC",
@@ -926,7 +926,7 @@
           }
         },
         "vs_spy": -26.11897969418444,
-        "timestamp": "2026-12-29T03:10:15.992479"
+        "timestamp": "2026-12-29T21:39:35.038232"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -940,7 +940,7 @@
           "sma20": 143.33900146484376,
           "sma50": 147.1663523864746
         },
-        "timestamp": "2026-12-29T03:10:15.994112"
+        "timestamp": "2026-12-29T21:39:35.040176"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -953,7 +953,7 @@
           "volume_vs_avg": -42.33279234724841,
           "price_change_20d": -2.884158853641272
         },
-        "timestamp": "2026-12-29T03:10:15.995346"
+        "timestamp": "2026-12-29T21:39:35.041614"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -968,7 +968,7 @@
           "high_60d": 208.3648966901098,
           "low_60d": 122.38999938964844
         },
-        "timestamp": "2026-12-29T03:10:16.001792"
+        "timestamp": "2026-12-29T21:39:35.048328"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -980,9 +980,9 @@
           "20d": 0.6389279373737455,
           "60d": -29.129751515046564
         },
-        "timestamp": "2026-12-29T03:10:16.003135"
+        "timestamp": "2026-12-29T21:39:35.049834"
       },
-      "timestamp": "2026-12-29T03:10:16.003141"
+      "timestamp": "2026-12-29T21:39:35.049842"
     },
     "INTC": {
       "ticker": "INTC",
@@ -1008,7 +1008,7 @@
           }
         },
         "vs_spy": -48.289229323547055,
-        "timestamp": "2026-12-29T03:10:16.005459"
+        "timestamp": "2026-12-29T21:39:35.052391"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1022,20 +1022,20 @@
           "sma20": 57.20399990081787,
           "sma50": 64.1489998626709
         },
-        "timestamp": "2026-12-29T03:10:16.007105"
+        "timestamp": "2026-12-29T21:39:35.054207"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 70555700,
-          "avg_volume_20d": 92059060,
-          "avg_volume_60d": 116349805,
-          "volume_vs_avg": -23.35822242808041,
+          "latest_volume": 70811900,
+          "avg_volume_20d": 92071870,
+          "avg_volume_60d": 116354075,
+          "volume_vs_avg": -23.090624747819287,
           "price_change_20d": -1.2837873757364004
         },
-        "timestamp": "2026-12-29T03:10:16.008399"
+        "timestamp": "2026-12-29T21:39:35.055616"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1050,7 +1050,7 @@
           "high_60d": 126.0,
           "low_60d": 49.15999984741211
         },
-        "timestamp": "2026-12-29T03:10:16.014784"
+        "timestamp": "2026-12-29T21:39:35.062168"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1062,9 +1062,9 @@
           "20d": 1.8118415909121444,
           "60d": -51.30000114440918
         },
-        "timestamp": "2026-12-29T03:10:16.016095"
+        "timestamp": "2026-12-29T21:39:35.063773"
       },
-      "timestamp": "2026-12-29T03:10:16.016101"
+      "timestamp": "2026-12-29T21:39:35.063781"
     },
     "PLTR": {
       "ticker": "PLTR",
@@ -1090,7 +1090,7 @@
           }
         },
         "vs_spy": 11.840499578651086,
-        "timestamp": "2026-12-29T03:10:16.018424"
+        "timestamp": "2026-12-29T21:39:35.066435"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1104,20 +1104,20 @@
           "sma20": 188.7515007019043,
           "sma50": 180.70539978027344
         },
-        "timestamp": "2026-12-29T03:10:16.020093"
+        "timestamp": "2026-12-29T21:39:35.068284"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 13009000,
-          "avg_volume_20d": 18976710,
-          "avg_volume_60d": 22384475,
-          "volume_vs_avg": -31.447548073401556,
+          "latest_volume": 13038200,
+          "avg_volume_20d": 18978170,
+          "avg_volume_60d": 22384961,
+          "volume_vs_avg": -31.29896085871293,
           "price_change_20d": 22.822025104735964
         },
-        "timestamp": "2026-12-29T03:10:16.021338"
+        "timestamp": "2026-12-29T21:39:35.069659"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1132,7 +1132,7 @@
           "high_60d": 212.94000244140625,
           "low_60d": 142.27999877929688
         },
-        "timestamp": "2026-12-29T03:10:16.027708"
+        "timestamp": "2026-12-29T21:39:35.076258"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1144,9 +1144,9 @@
           "20d": 20.125462928374095,
           "60d": 8.829727757788962
         },
-        "timestamp": "2026-12-29T03:10:16.028928"
+        "timestamp": "2026-12-29T21:39:35.077982"
       },
-      "timestamp": "2026-12-29T03:10:16.028935"
+      "timestamp": "2026-12-29T21:39:35.077990"
     },
     "CRWD": {
       "ticker": "CRWD",
@@ -1172,7 +1172,7 @@
           }
         },
         "vs_spy": 0.45148825052219177,
-        "timestamp": "2026-12-29T03:10:16.031233"
+        "timestamp": "2026-12-29T21:39:35.080735"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1186,20 +1186,20 @@
           "sma20": 246.87300186157228,
           "sma50": 239.27559997558595
         },
-        "timestamp": "2026-12-29T03:10:16.032859"
+        "timestamp": "2026-12-29T21:39:35.082635"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 4845900,
-          "avg_volume_20d": 11021060,
-          "avg_volume_60d": 10480946,
-          "volume_vs_avg": -56.03054515627354,
+          "latest_volume": 4863300,
+          "avg_volume_20d": 11021930,
+          "avg_volume_60d": 10481236,
+          "volume_vs_avg": -55.87614873257225,
           "price_change_20d": 10.21934735791843
         },
-        "timestamp": "2026-12-29T03:10:16.034093"
+        "timestamp": "2026-12-29T21:39:35.084005"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1214,7 +1214,7 @@
           "high_60d": 286.989990234375,
           "low_60d": 194.6999969482422
         },
-        "timestamp": "2026-12-29T03:10:16.040532"
+        "timestamp": "2026-12-29T21:39:35.090653"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1226,9 +1226,9 @@
           "20d": 19.373850102347,
           "60d": -2.559283570339932
         },
-        "timestamp": "2026-12-29T03:10:16.041906"
+        "timestamp": "2026-12-29T21:39:35.092228"
       },
-      "timestamp": "2026-12-29T03:10:16.041913"
+      "timestamp": "2026-12-29T21:39:35.092236"
     },
     "NBIS": {
       "ticker": "NBIS",
@@ -1254,7 +1254,7 @@
           }
         },
         "vs_spy": -56.581099582782244,
-        "timestamp": "2026-12-29T03:10:16.044201"
+        "timestamp": "2026-12-29T21:39:35.094827"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1268,20 +1268,20 @@
           "sma20": 96.36425018310547,
           "sma50": 119.46240051269531
         },
-        "timestamp": "2026-12-29T03:10:16.045840"
+        "timestamp": "2026-12-29T21:39:35.096686"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 12619100,
-          "avg_volume_20d": 21182465,
-          "avg_volume_60d": 25760886,
-          "volume_vs_avg": -40.426668945280916,
+          "latest_volume": 12672800,
+          "avg_volume_20d": 21185150,
+          "avg_volume_60d": 25761781,
+          "volume_vs_avg": -40.180739810669266,
           "price_change_20d": -1.542013209344406
         },
-        "timestamp": "2026-12-29T03:10:16.047069"
+        "timestamp": "2026-12-29T21:39:35.098008"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1296,7 +1296,7 @@
           "high_60d": 255.10000610351562,
           "low_60d": 75.5999984741211
         },
-        "timestamp": "2026-12-29T03:10:16.053553"
+        "timestamp": "2026-12-29T21:39:35.104682"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1308,9 +1308,9 @@
           "20d": 4.918401040585985,
           "60d": -59.59187140364437
         },
-        "timestamp": "2026-12-29T03:10:16.054804"
+        "timestamp": "2026-12-29T21:39:35.106189"
       },
-      "timestamp": "2026-12-29T03:10:16.054810"
+      "timestamp": "2026-12-29T21:39:35.106197"
     },
     "ORCL": {
       "ticker": "ORCL",
@@ -1336,7 +1336,7 @@
           }
         },
         "vs_spy": -11.420063035729733,
-        "timestamp": "2026-12-29T03:10:16.057146"
+        "timestamp": "2026-12-29T21:39:35.108773"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1350,20 +1350,20 @@
           "sma20": 108.58800048828125,
           "sma50": 116.51700012207031
         },
-        "timestamp": "2026-12-29T03:10:16.058765"
+        "timestamp": "2026-12-29T21:39:35.110621"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 15560900,
-          "avg_volume_20d": 37186345,
-          "avg_volume_60d": 35999236,
-          "volume_vs_avg": -58.15426334585989,
+          "latest_volume": 15622700,
+          "avg_volume_20d": 37189435,
+          "avg_volume_60d": 36000266,
+          "volume_vs_avg": -57.99156400198066,
           "price_change_20d": 6.582756684493463
         },
-        "timestamp": "2026-12-29T03:10:16.059995"
+        "timestamp": "2026-12-29T21:39:35.111953"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1378,7 +1378,7 @@
           "high_60d": 148.47999572753906,
           "low_60d": 92.2699966430664
         },
-        "timestamp": "2026-12-29T03:10:16.066535"
+        "timestamp": "2026-12-29T21:39:35.118625"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1390,9 +1390,9 @@
           "20d": 9.875853731263984,
           "60d": -14.430834856591856
         },
-        "timestamp": "2026-12-29T03:10:16.067843"
+        "timestamp": "2026-12-29T21:39:35.120190"
       },
-      "timestamp": "2026-12-29T03:10:16.067849"
+      "timestamp": "2026-12-29T21:39:35.120198"
     },
     "PSTG": {
       "ticker": "PSTG",
@@ -1418,7 +1418,7 @@
           }
         },
         "vs_spy": 15.310815684845391,
-        "timestamp": "2026-12-29T03:10:16.070429"
+        "timestamp": "2026-12-29T21:39:35.122816"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1432,7 +1432,7 @@
           "sma20": 77.79749908447266,
           "sma50": 73.45839973449706
         },
-        "timestamp": "2026-12-29T03:10:16.072058"
+        "timestamp": "2026-12-29T21:39:35.124623"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -1445,7 +1445,7 @@
           "volume_vs_avg": -27.034829578315602,
           "price_change_20d": -10.926339878341329
         },
-        "timestamp": "2026-12-29T03:10:16.073266"
+        "timestamp": "2026-12-29T21:39:35.125908"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1460,7 +1460,7 @@
           "high_60d": 93.91999816894531,
           "low_60d": 56.779998779296875
         },
-        "timestamp": "2026-12-29T03:10:16.079808"
+        "timestamp": "2026-12-29T21:39:35.132558"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1472,9 +1472,9 @@
           "20d": -13.711223239535485,
           "60d": 12.300043863983268
         },
-        "timestamp": "2026-12-29T03:10:16.080989"
+        "timestamp": "2026-12-29T21:39:35.133984"
       },
-      "timestamp": "2026-12-29T03:10:16.080995"
+      "timestamp": "2026-12-29T21:39:35.133991"
     },
     "CEG": {
       "ticker": "CEG",
@@ -1500,7 +1500,7 @@
           }
         },
         "vs_spy": 9.40648481246843,
-        "timestamp": "2026-12-29T03:10:16.083278"
+        "timestamp": "2026-12-29T21:39:35.136492"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1514,7 +1514,7 @@
           "sma20": 256.00875091552734,
           "sma50": 257.724873046875
         },
-        "timestamp": "2026-12-29T03:10:16.084857"
+        "timestamp": "2026-12-29T21:39:35.138251"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -1527,7 +1527,7 @@
           "volume_vs_avg": -50.73398822136965,
           "price_change_20d": 14.751773492090091
         },
-        "timestamp": "2026-12-29T03:10:16.086085"
+        "timestamp": "2026-12-29T21:39:35.139561"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1542,7 +1542,7 @@
           "high_60d": 309.3278684947469,
           "low_60d": 225.42999267578125
         },
-        "timestamp": "2026-12-29T03:10:16.092613"
+        "timestamp": "2026-12-29T21:39:35.146077"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1554,9 +1554,9 @@
           "20d": 15.522885555496169,
           "60d": 6.395712991606306
         },
-        "timestamp": "2026-12-29T03:10:16.093796"
+        "timestamp": "2026-12-29T21:39:35.147621"
       },
-      "timestamp": "2026-12-29T03:10:16.093803"
+      "timestamp": "2026-12-29T21:39:35.147629"
     },
     "TLN": {
       "ticker": "TLN",
@@ -1582,7 +1582,7 @@
           }
         },
         "vs_spy": 40.65044412503328,
-        "timestamp": "2026-12-29T03:10:16.096059"
+        "timestamp": "2026-12-29T21:39:35.150140"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1596,7 +1596,7 @@
           "sma20": 391.4874969482422,
           "sma50": 367.0420983886719
         },
-        "timestamp": "2026-12-29T03:10:16.097605"
+        "timestamp": "2026-12-29T21:39:35.151913"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -1609,7 +1609,7 @@
           "volume_vs_avg": -45.22253345782757,
           "price_change_20d": 19.414613183544805
         },
-        "timestamp": "2026-12-29T03:10:16.098793"
+        "timestamp": "2026-12-29T21:39:35.153181"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1624,7 +1624,7 @@
           "high_60d": 444.9649963378906,
           "low_60d": 306.0899963378906
         },
-        "timestamp": "2026-12-29T03:10:16.105214"
+        "timestamp": "2026-12-29T21:39:35.159778"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1636,9 +1636,9 @@
           "20d": 23.651427564795124,
           "60d": 37.63967230417116
         },
-        "timestamp": "2026-12-29T03:10:16.106388"
+        "timestamp": "2026-12-29T21:39:35.161406"
       },
-      "timestamp": "2026-12-29T03:10:16.106394"
+      "timestamp": "2026-12-29T21:39:35.161413"
     },
     "MTZ": {
       "ticker": "MTZ",
@@ -1664,7 +1664,7 @@
           }
         },
         "vs_spy": -6.30309545152833,
-        "timestamp": "2026-12-29T03:10:16.108673"
+        "timestamp": "2026-12-29T21:39:35.164087"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1678,7 +1678,7 @@
           "sma20": 179.07600021362305,
           "sma50": 176.94740081787108
         },
-        "timestamp": "2026-12-29T03:10:16.110215"
+        "timestamp": "2026-12-29T21:39:35.165987"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -1691,7 +1691,7 @@
           "volume_vs_avg": -1.812584857377042,
           "price_change_20d": 21.380685698204992
         },
-        "timestamp": "2026-12-29T03:10:16.111474"
+        "timestamp": "2026-12-29T21:39:35.167338"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1706,7 +1706,7 @@
           "high_60d": 233.2100067138672,
           "low_60d": 142.3699951171875
         },
-        "timestamp": "2026-12-29T03:10:16.117808"
+        "timestamp": "2026-12-29T21:39:35.174011"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1718,9 +1718,9 @@
           "20d": 22.90517095361386,
           "60d": -9.313867272390453
         },
-        "timestamp": "2026-12-29T03:10:16.119002"
+        "timestamp": "2026-12-29T21:39:35.175676"
       },
-      "timestamp": "2026-12-29T03:10:16.119008"
+      "timestamp": "2026-12-29T21:39:35.175684"
     },
     "WDC": {
       "ticker": "WDC",
@@ -1746,7 +1746,7 @@
           }
         },
         "vs_spy": -19.45110930585392,
-        "timestamp": "2026-12-29T03:10:16.121302"
+        "timestamp": "2026-12-29T21:39:35.178421"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1760,7 +1760,7 @@
           "sma20": 333.00619354248045,
           "sma50": 325.22612243652344
         },
-        "timestamp": "2026-12-29T03:10:16.122856"
+        "timestamp": "2026-12-29T21:39:35.180328"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -1773,7 +1773,7 @@
           "volume_vs_avg": -33.15060586336402,
           "price_change_20d": 11.513332742840788
         },
-        "timestamp": "2026-12-29T03:10:16.124069"
+        "timestamp": "2026-12-29T21:39:35.181709"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1788,7 +1788,7 @@
           "high_60d": 447.4723951645092,
           "low_60d": 244.64010207877496
         },
-        "timestamp": "2026-12-29T03:10:16.130593"
+        "timestamp": "2026-12-29T21:39:35.188404"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1800,9 +1800,9 @@
           "20d": 22.782626674531393,
           "60d": -22.461881126716044
         },
-        "timestamp": "2026-12-29T03:10:16.131769"
+        "timestamp": "2026-12-29T21:39:35.190115"
       },
-      "timestamp": "2026-12-29T03:10:16.131775"
+      "timestamp": "2026-12-29T21:39:35.190123"
     },
     "STX": {
       "ticker": "STX",
@@ -1828,7 +1828,7 @@
           }
         },
         "vs_spy": -32.76408463645329,
-        "timestamp": "2026-12-29T03:10:16.134001"
+        "timestamp": "2026-12-29T21:39:35.192809"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1842,7 +1842,7 @@
           "sma20": 564.2615936279296,
           "sma50": 567.2523217773437
         },
-        "timestamp": "2026-12-29T03:10:16.135530"
+        "timestamp": "2026-12-29T21:39:35.194674"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -1855,7 +1855,7 @@
           "volume_vs_avg": -26.952200538393324,
           "price_change_20d": 7.754515507198434
         },
-        "timestamp": "2026-12-29T03:10:16.136724"
+        "timestamp": "2026-12-29T21:39:35.195988"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1870,7 +1870,7 @@
           "high_60d": 901.8347551751286,
           "low_60d": 431.48247395730925
         },
-        "timestamp": "2026-12-29T03:10:16.143146"
+        "timestamp": "2026-12-29T21:39:35.202659"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1882,9 +1882,9 @@
           "20d": 19.156629886657385,
           "60d": -35.774856457315416
         },
-        "timestamp": "2026-12-29T03:10:16.144347"
+        "timestamp": "2026-12-29T21:39:35.204126"
       },
-      "timestamp": "2026-12-29T03:10:16.144353"
+      "timestamp": "2026-12-29T21:39:35.204133"
     },
     "TSLA": {
       "ticker": "TSLA",
@@ -1910,7 +1910,7 @@
           }
         },
         "vs_spy": 11.968441057218536,
-        "timestamp": "2026-12-29T03:10:16.146590"
+        "timestamp": "2026-12-29T21:39:35.206723"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -1924,20 +1924,20 @@
           "sma20": 384.7904983520508,
           "sma50": 383.4363983154297
         },
-        "timestamp": "2026-12-29T03:10:16.148094"
+        "timestamp": "2026-12-29T21:39:35.208510"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 21882400,
-          "avg_volume_20d": 33530375,
-          "avg_volume_60d": 35425543,
-          "volume_vs_avg": -34.73857658913746,
+          "latest_volume": 21959000,
+          "avg_volume_20d": 33534205,
+          "avg_volume_60d": 35426820,
+          "volume_vs_avg": -34.517606724238725,
           "price_change_20d": -6.743534109974069
         },
-        "timestamp": "2026-12-29T03:10:16.149280"
+        "timestamp": "2026-12-29T21:39:35.209794"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -1952,7 +1952,7 @@
           "high_60d": 430.5,
           "low_60d": 338.1499938964844
         },
-        "timestamp": "2026-12-29T03:10:16.156405"
+        "timestamp": "2026-12-29T21:39:35.216247"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -1964,9 +1964,9 @@
           "20d": -3.5425033569335906,
           "60d": 8.957669236356413
         },
-        "timestamp": "2026-12-29T03:10:16.158203"
+        "timestamp": "2026-12-29T21:39:35.217582"
       },
-      "timestamp": "2026-12-29T03:10:16.158210"
+      "timestamp": "2026-12-29T21:39:35.217589"
     },
     "QQQ": {
       "ticker": "QQQ",
@@ -1992,7 +1992,7 @@
           }
         },
         "vs_spy": -5.3683554871014625,
-        "timestamp": "2026-12-29T03:10:16.160536"
+        "timestamp": "2026-12-29T21:39:35.220117"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2006,20 +2006,20 @@
           "sma20": 657.5602325439453,
           "sma50": 670.8028552246094
         },
-        "timestamp": "2026-12-29T03:10:16.162181"
+        "timestamp": "2026-12-29T21:39:35.221834"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 28122900,
-          "avg_volume_20d": 43862765,
-          "avg_volume_60d": 48022290,
-          "volume_vs_avg": -35.88434290451138,
+          "latest_volume": 28278700,
+          "avg_volume_20d": 43870555,
+          "avg_volume_60d": 48024886,
+          "volume_vs_avg": -35.540592089614556,
           "price_change_20d": 3.2977857266546007
         },
-        "timestamp": "2026-12-29T03:10:16.163392"
+        "timestamp": "2026-12-29T21:39:35.223065"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2034,7 +2034,7 @@
           "high_60d": 761.530985226113,
           "low_60d": 605.1738504887171
         },
-        "timestamp": "2026-12-29T03:10:16.169902"
+        "timestamp": "2026-12-29T21:39:35.229545"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2046,9 +2046,9 @@
           "20d": 4.433919441462719,
           "60d": -8.379127307963586
         },
-        "timestamp": "2026-12-29T03:10:16.171070"
+        "timestamp": "2026-12-29T21:39:35.231146"
       },
-      "timestamp": "2026-12-29T03:10:16.171076"
+      "timestamp": "2026-12-29T21:39:35.231154"
     },
     "TQQQ": {
       "ticker": "TQQQ",
@@ -2074,7 +2074,7 @@
           }
         },
         "vs_spy": -28.129857171767824,
-        "timestamp": "2026-12-29T03:10:16.173358"
+        "timestamp": "2026-12-29T21:39:35.233738"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2088,20 +2088,20 @@
           "sma20": 49.8326961517334,
           "sma50": 55.234404754638675
         },
-        "timestamp": "2026-12-29T03:10:16.174947"
+        "timestamp": "2026-12-29T21:39:35.235537"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 54111700,
-          "avg_volume_20d": 87596895,
-          "avg_volume_60d": 87636171,
-          "volume_vs_avg": -38.22646339233828,
+          "latest_volume": 54840500,
+          "avg_volume_20d": 87633335,
+          "avg_volume_60d": 87648318,
+          "volume_vs_avg": -37.420503282227024,
           "price_change_20d": 7.629516114821766
         },
-        "timestamp": "2026-12-29T03:10:16.176170"
+        "timestamp": "2026-12-29T21:39:35.236849"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2116,7 +2116,7 @@
           "high_60d": 85.000540778966,
           "low_60d": 39.44176462141305
         },
-        "timestamp": "2026-12-29T03:10:16.182616"
+        "timestamp": "2026-12-29T21:39:35.243554"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2128,9 +2128,9 @@
           "20d": 10.978480121864397,
           "60d": -31.14062899262995
         },
-        "timestamp": "2026-12-29T03:10:16.183917"
+        "timestamp": "2026-12-29T21:39:35.245141"
       },
-      "timestamp": "2026-12-29T03:10:16.183923"
+      "timestamp": "2026-12-29T21:39:35.245150"
     },
     "SPY": {
       "ticker": "SPY",
@@ -2156,7 +2156,7 @@
           }
         },
         "vs_spy": 0.0,
-        "timestamp": "2026-12-29T03:10:16.186217"
+        "timestamp": "2026-12-29T21:39:35.247732"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2170,20 +2170,20 @@
           "sma20": 721.3276580810547,
           "sma50": 735.8335217285156
         },
-        "timestamp": "2026-12-29T03:10:16.187851"
+        "timestamp": "2026-12-29T21:39:35.249553"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 38147500,
-          "avg_volume_20d": 52118385,
-          "avg_volume_60d": 51620008,
-          "volume_vs_avg": -26.806058936784016,
+          "latest_volume": 38207500,
+          "avg_volume_20d": 52121385,
+          "avg_volume_60d": 51621008,
+          "volume_vs_avg": -26.69515593263686,
           "price_change_20d": 1.100806089795281
         },
-        "timestamp": "2026-12-29T03:10:16.189035"
+        "timestamp": "2026-12-29T21:39:35.250836"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2198,7 +2198,7 @@
           "high_60d": 779.0799741939132,
           "low_60d": 684.518244960315
         },
-        "timestamp": "2026-12-29T03:10:16.195443"
+        "timestamp": "2026-12-29T21:39:35.257455"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2210,9 +2210,9 @@
           "20d": 1.7393450841713065,
           "60d": -3.0107718208621237
         },
-        "timestamp": "2026-12-29T03:10:16.196779"
+        "timestamp": "2026-12-29T21:39:35.258977"
       },
-      "timestamp": "2026-12-29T03:10:16.196785"
+      "timestamp": "2026-12-29T21:39:35.258984"
     },
     "SSO": {
       "ticker": "SSO",
@@ -2238,7 +2238,7 @@
           }
         },
         "vs_spy": -5.345503729550295,
-        "timestamp": "2026-12-29T03:10:16.199065"
+        "timestamp": "2026-12-29T21:39:35.261620"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2252,20 +2252,20 @@
           "sma20": 60.85880699157715,
           "sma50": 63.90214668273926
         },
-        "timestamp": "2026-12-29T03:10:16.200720"
+        "timestamp": "2026-12-29T21:39:35.264084"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "weak_uptrend",
         "interpretation": "Volume decreasing on uptrend (weak/exhaustion)",
         "components": {
-          "latest_volume": 1849500,
-          "avg_volume_20d": 3501215,
-          "avg_volume_60d": 4598425,
-          "volume_vs_avg": -47.1754805117652,
+          "latest_volume": 1864900,
+          "avg_volume_20d": 3501985,
+          "avg_volume_60d": 4598681,
+          "volume_vs_avg": -46.74734472020868,
           "price_change_20d": 1.6494493476203909
         },
-        "timestamp": "2026-12-29T03:10:16.201923"
+        "timestamp": "2026-12-29T21:39:35.265424"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2280,7 +2280,7 @@
           "high_60d": 72.50345159836556,
           "low_60d": 54.91568410216741
         },
-        "timestamp": "2026-12-29T03:10:16.208352"
+        "timestamp": "2026-12-29T21:39:35.272028"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2292,9 +2292,9 @@
           "20d": 2.6144263891328734,
           "60d": -8.356275550412418
         },
-        "timestamp": "2026-12-29T03:10:16.209555"
+        "timestamp": "2026-12-29T21:39:35.273692"
       },
-      "timestamp": "2026-12-29T03:10:16.209561"
+      "timestamp": "2026-12-29T21:39:35.273700"
     },
     "UPRO": {
       "ticker": "UPRO",
@@ -2320,7 +2320,7 @@
           }
         },
         "vs_spy": -11.315337256956072,
-        "timestamp": "2026-12-29T03:10:16.211932"
+        "timestamp": "2026-12-29T21:39:35.276382"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2334,20 +2334,20 @@
           "sma20": 118.64772758483886,
           "sma50": 128.8628172302246
         },
-        "timestamp": "2026-12-29T03:10:16.213593"
+        "timestamp": "2026-12-29T21:39:35.278239"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 1577600,
-          "avg_volume_20d": 2412730,
-          "avg_volume_60d": 2726345,
-          "volume_vs_avg": -34.61348762605015,
+          "latest_volume": 1592600,
+          "avg_volume_20d": 2413480,
+          "avg_volume_60d": 2726595,
+          "volume_vs_avg": -34.01229759517378,
           "price_change_20d": 1.869603173810619
         },
-        "timestamp": "2026-12-29T03:10:16.214832"
+        "timestamp": "2026-12-29T21:39:35.279600"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2362,7 +2362,7 @@
           "high_60d": 157.25242696319435,
           "low_60d": 101.53478390436088
         },
-        "timestamp": "2026-12-29T03:10:16.221366"
+        "timestamp": "2026-12-29T21:39:35.286155"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2374,9 +2374,9 @@
           "20d": 3.2741906232826024,
           "60d": -14.326109077818195
         },
-        "timestamp": "2026-12-29T03:10:16.222736"
+        "timestamp": "2026-12-29T21:39:35.287749"
       },
-      "timestamp": "2026-12-29T03:10:16.222742"
+      "timestamp": "2026-12-29T21:39:35.287756"
     },
     "VOO": {
       "ticker": "VOO",
@@ -2402,7 +2402,7 @@
           }
         },
         "vs_spy": 0.01316010917530308,
-        "timestamp": "2026-12-29T03:10:16.225037"
+        "timestamp": "2026-12-29T21:39:35.290295"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2416,20 +2416,20 @@
           "sma20": 663.1615570068359,
           "sma50": 676.5645166015624
         },
-        "timestamp": "2026-12-29T03:10:16.226665"
+        "timestamp": "2026-12-29T21:39:35.292053"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "volume_confirming_uptrend",
         "interpretation": "Volume increasing on uptrend (healthy)",
         "components": {
-          "latest_volume": 6258600,
-          "avg_volume_20d": 12016330,
-          "avg_volume_60d": 9374303,
-          "volume_vs_avg": -47.91587780961408,
+          "latest_volume": 6277600,
+          "avg_volume_20d": 12017280,
+          "avg_volume_60d": 9374620,
+          "volume_vs_avg": -47.76188954572083,
           "price_change_20d": 1.2567997987300572
         },
-        "timestamp": "2026-12-29T03:10:16.227852"
+        "timestamp": "2026-12-29T21:39:35.293313"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2444,7 +2444,7 @@
           "high_60d": 716.2803745959515,
           "low_60d": 629.3162053505984
         },
-        "timestamp": "2026-12-29T03:10:16.234306"
+        "timestamp": "2026-12-29T21:39:35.299799"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2456,9 +2456,9 @@
           "20d": 1.717899582236293,
           "60d": -2.9976117116868206
         },
-        "timestamp": "2026-12-29T03:10:16.235568"
+        "timestamp": "2026-12-29T21:39:35.301238"
       },
-      "timestamp": "2026-12-29T03:10:16.235575"
+      "timestamp": "2026-12-29T21:39:35.301245"
     },
     "IWM": {
       "ticker": "IWM",
@@ -2484,7 +2484,7 @@
           }
         },
         "vs_spy": -0.8334762645198834,
-        "timestamp": "2026-12-29T03:10:16.237868"
+        "timestamp": "2026-12-29T21:39:35.303867"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2498,20 +2498,20 @@
           "sma20": 267.56435241699216,
           "sma50": 271.2883071899414
         },
-        "timestamp": "2026-12-29T03:10:16.239499"
+        "timestamp": "2026-12-29T21:39:35.305713"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 12840200,
-          "avg_volume_20d": 22844110,
-          "avg_volume_60d": 25053016,
-          "volume_vs_avg": -43.79207594430249,
+          "latest_volume": 12850800,
+          "avg_volume_20d": 22844640,
+          "avg_volume_60d": 25053193,
+          "volume_vs_avg": -43.74697959784002,
           "price_change_20d": -1.93940963202488
         },
-        "timestamp": "2026-12-29T03:10:16.240715"
+        "timestamp": "2026-12-29T21:39:35.307027"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2526,7 +2526,7 @@
           "high_60d": 285.01401998180245,
           "low_60d": 255.28460337226554
         },
-        "timestamp": "2026-12-29T03:10:16.247140"
+        "timestamp": "2026-12-29T21:39:35.313616"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2538,9 +2538,9 @@
           "20d": -2.0074625278809544,
           "60d": -3.844248085382007
         },
-        "timestamp": "2026-12-29T03:10:16.248360"
+        "timestamp": "2026-12-29T21:39:35.315163"
       },
-      "timestamp": "2026-12-29T03:10:16.248366"
+      "timestamp": "2026-12-29T21:39:35.315170"
     },
     "DIA": {
       "ticker": "DIA",
@@ -2566,7 +2566,7 @@
           }
         },
         "vs_spy": 2.4811565498087162,
-        "timestamp": "2026-12-29T03:10:16.250610"
+        "timestamp": "2026-12-29T21:39:35.317696"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2578,9 +2578,9 @@
           "price_range_pct": 6.937118882158664,
           "close": 504.0799865722656,
           "sma20": 498.23807220458986,
-          "sma50": 507.53428955078124
+          "sma50": 507.53429260253904
         },
-        "timestamp": "2026-12-29T03:10:16.252183"
+        "timestamp": "2026-12-29T21:39:35.319477"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -2593,7 +2593,7 @@
           "volume_vs_avg": -34.50184146082799,
           "price_change_20d": -0.4290527840718261
         },
-        "timestamp": "2026-12-29T03:10:16.253403"
+        "timestamp": "2026-12-29T21:39:35.320760"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2605,10 +2605,10 @@
           "nearest_support": 502.85820780211003,
           "dist_to_resistance_pct": 1.7668664528897038,
           "dist_to_support_pct": 0.24296685451268285,
-          "high_60d": 534.7587049061041,
+          "high_60d": 534.7587685914485,
           "low_60d": 474.50590753420136
         },
-        "timestamp": "2026-12-29T03:10:16.259785"
+        "timestamp": "2026-12-29T21:39:35.327334"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2620,9 +2620,9 @@
           "20d": -0.4624022548294193,
           "60d": -0.5296152710534074
         },
-        "timestamp": "2026-12-29T03:10:16.260963"
+        "timestamp": "2026-12-29T21:39:35.329019"
       },
-      "timestamp": "2026-12-29T03:10:16.260970"
+      "timestamp": "2026-12-29T21:39:35.329026"
     },
     "VTI": {
       "ticker": "VTI",
@@ -2648,7 +2648,7 @@
           }
         },
         "vs_spy": 0.3307251290501134,
-        "timestamp": "2026-12-29T03:10:16.263224"
+        "timestamp": "2026-12-29T21:39:35.331722"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2662,7 +2662,7 @@
           "sma20": 355.9900131225586,
           "sma50": 362.37745971679686
         },
-        "timestamp": "2026-12-29T03:10:16.264768"
+        "timestamp": "2026-12-29T21:39:35.333564"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -2675,7 +2675,7 @@
           "volume_vs_avg": -10.089148894739964,
           "price_change_20d": 1.1202457971918767
         },
-        "timestamp": "2026-12-29T03:10:16.265984"
+        "timestamp": "2026-12-29T21:39:35.334883"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2690,7 +2690,7 @@
           "high_60d": 382.65681657249314,
           "low_60d": 337.3181782916917
         },
-        "timestamp": "2026-12-29T03:10:16.272450"
+        "timestamp": "2026-12-29T21:39:35.341452"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2702,9 +2702,9 @@
           "20d": 1.5929270777160554,
           "60d": -2.6800466918120103
         },
-        "timestamp": "2026-12-29T03:10:16.273642"
+        "timestamp": "2026-12-29T21:39:35.343014"
       },
-      "timestamp": "2026-12-29T03:10:16.273648"
+      "timestamp": "2026-12-29T21:39:35.343022"
     },
     "VT": {
       "ticker": "VT",
@@ -2730,7 +2730,7 @@
           }
         },
         "vs_spy": -1.6216726767441902,
-        "timestamp": "2026-12-29T03:10:16.275902"
+        "timestamp": "2026-12-29T21:39:35.345653"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2744,7 +2744,7 @@
           "sma20": 148.94449996948242,
           "sma50": 151.8559997558594
         },
-        "timestamp": "2026-12-29T03:10:16.277511"
+        "timestamp": "2026-12-29T21:39:35.347494"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -2757,7 +2757,7 @@
           "volume_vs_avg": -7.565660050724244,
           "price_change_20d": -0.2849143128797915
         },
-        "timestamp": "2026-12-29T03:10:16.278741"
+        "timestamp": "2026-12-29T21:39:35.348828"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2772,7 +2772,7 @@
           "high_60d": 161.22000122070312,
           "low_60d": 141.47999572753906
         },
-        "timestamp": "2026-12-29T03:10:16.285300"
+        "timestamp": "2026-12-29T21:39:35.355493"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2784,9 +2784,9 @@
           "20d": 0.20642750865762505,
           "60d": -4.632444497606314
         },
-        "timestamp": "2026-12-29T03:10:16.286549"
+        "timestamp": "2026-12-29T21:39:35.357100"
       },
-      "timestamp": "2026-12-29T03:10:16.286555"
+      "timestamp": "2026-12-29T21:39:35.357108"
     },
     "VXUS": {
       "ticker": "VXUS",
@@ -2812,7 +2812,7 @@
           }
         },
         "vs_spy": -2.6711763830565505,
-        "timestamp": "2026-12-29T03:10:16.288789"
+        "timestamp": "2026-12-29T21:39:35.359696"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2826,7 +2826,7 @@
           "sma20": 77.77982521057129,
           "sma50": 79.11592010498048
         },
-        "timestamp": "2026-12-29T03:10:16.290305"
+        "timestamp": "2026-12-29T21:39:35.361532"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -2839,7 +2839,7 @@
           "volume_vs_avg": 2.4054640350795964,
           "price_change_20d": -0.5231988205071536
         },
-        "timestamp": "2026-12-29T03:10:16.291496"
+        "timestamp": "2026-12-29T21:39:35.362835"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2854,7 +2854,7 @@
           "high_60d": 84.49224678626712,
           "low_60d": 73.67700557964156
         },
-        "timestamp": "2026-12-29T03:10:16.297788"
+        "timestamp": "2026-12-29T21:39:35.369354"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2866,9 +2866,9 @@
           "20d": 0.17734991573798986,
           "60d": -5.681948203918674
         },
-        "timestamp": "2026-12-29T03:10:16.298957"
+        "timestamp": "2026-12-29T21:39:35.370898"
       },
-      "timestamp": "2026-12-29T03:10:16.298962"
+      "timestamp": "2026-12-29T21:39:35.370906"
     },
     "SCHD": {
       "ticker": "SCHD",
@@ -2894,7 +2894,7 @@
           }
         },
         "vs_spy": 10.809738366144394,
-        "timestamp": "2026-12-29T03:10:16.301355"
+        "timestamp": "2026-12-29T21:39:35.373513"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2908,20 +2908,20 @@
           "sma20": 34.5406099319458,
           "sma50": 34.80094573974609
         },
-        "timestamp": "2026-12-29T03:10:16.302963"
+        "timestamp": "2026-12-29T21:39:35.375303"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 26976200,
-          "avg_volume_20d": 28763195,
-          "avg_volume_60d": 26116405,
-          "volume_vs_avg": -6.212783385155928,
+          "latest_volume": 27069400,
+          "avg_volume_20d": 28767855,
+          "avg_volume_60d": 26117958,
+          "volume_vs_avg": -5.904002922706608,
           "price_change_20d": -0.6570397182413701
         },
-        "timestamp": "2026-12-29T03:10:16.304188"
+        "timestamp": "2026-12-29T21:39:35.376682"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -2936,7 +2936,7 @@
           "high_60d": 36.09362405516017,
           "low_60d": 32.10526991010627
         },
-        "timestamp": "2026-12-29T03:10:16.310583"
+        "timestamp": "2026-12-29T21:39:35.383166"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -2948,9 +2948,9 @@
           "20d": -1.297597333813083,
           "60d": 7.798966545282271
         },
-        "timestamp": "2026-12-29T03:10:16.311801"
+        "timestamp": "2026-12-29T21:39:35.384815"
       },
-      "timestamp": "2026-12-29T03:10:16.311806"
+      "timestamp": "2026-12-29T21:39:35.384823"
     },
     "QUAL": {
       "ticker": "QUAL",
@@ -2976,7 +2976,7 @@
           }
         },
         "vs_spy": 1.0512893273034174,
-        "timestamp": "2026-12-29T03:10:16.314154"
+        "timestamp": "2026-12-29T21:39:35.387509"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -2990,7 +2990,7 @@
           "sma20": 53.493211555480954,
           "sma50": 54.49412178039551
         },
-        "timestamp": "2026-12-29T03:10:16.315723"
+        "timestamp": "2026-12-29T21:39:35.389334"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3003,7 +3003,7 @@
           "volume_vs_avg": -32.18501036705259,
           "price_change_20d": 0.3581363640603241
         },
-        "timestamp": "2026-12-29T03:10:16.316951"
+        "timestamp": "2026-12-29T21:39:35.390690"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3018,7 +3018,7 @@
           "high_60d": 56.84980363768818,
           "low_60d": 50.84000015258789
         },
-        "timestamp": "2026-12-29T03:10:16.323361"
+        "timestamp": "2026-12-29T21:39:35.397266"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3030,9 +3030,9 @@
           "20d": 0.17456858186932767,
           "60d": -1.9594824935587063
         },
-        "timestamp": "2026-12-29T03:10:16.324557"
+        "timestamp": "2026-12-29T21:39:35.398935"
       },
-      "timestamp": "2026-12-29T03:10:16.324562"
+      "timestamp": "2026-12-29T21:39:35.398943"
     },
     "XLU": {
       "ticker": "XLU",
@@ -3058,7 +3058,7 @@
           }
         },
         "vs_spy": 13.868364359265895,
-        "timestamp": "2026-12-29T03:10:16.326815"
+        "timestamp": "2026-12-29T21:39:35.401590"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3072,20 +3072,20 @@
           "sma20": 43.01519241333008,
           "sma50": 42.88539566040039
         },
-        "timestamp": "2026-12-29T03:10:16.328360"
+        "timestamp": "2026-12-29T21:39:35.403408"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 9135400,
-          "avg_volume_20d": 20258495,
-          "avg_volume_60d": 25251123,
-          "volume_vs_avg": -54.905830862559135,
+          "latest_volume": 9145800,
+          "avg_volume_20d": 20259015,
+          "avg_volume_60d": 25251296,
+          "volume_vs_avg": -54.855653149968056,
           "price_change_20d": 0.9832259151369094
         },
-        "timestamp": "2026-12-29T03:10:16.329564"
+        "timestamp": "2026-12-29T21:39:35.404763"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3100,7 +3100,7 @@
           "high_60d": 44.544198575399896,
           "low_60d": 39.25761313238166
         },
-        "timestamp": "2026-12-29T03:10:16.335907"
+        "timestamp": "2026-12-29T21:39:35.411375"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3112,9 +3112,9 @@
           "20d": 0.5906588670860469,
           "60d": 10.857592538403772
         },
-        "timestamp": "2026-12-29T03:10:16.337108"
+        "timestamp": "2026-12-29T21:39:35.413281"
       },
-      "timestamp": "2026-12-29T03:10:16.337114"
+      "timestamp": "2026-12-29T21:39:35.413289"
     },
     "XLF": {
       "ticker": "XLF",
@@ -3140,7 +3140,7 @@
           }
         },
         "vs_spy": 8.132350438865055,
-        "timestamp": "2026-12-29T03:10:16.339434"
+        "timestamp": "2026-12-29T21:39:35.415907"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3154,20 +3154,20 @@
           "sma20": 55.25740795135498,
           "sma50": 56.0513623046875
         },
-        "timestamp": "2026-12-29T03:10:16.340980"
+        "timestamp": "2026-12-29T21:39:35.417754"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 18010700,
-          "avg_volume_20d": 37896080,
-          "avg_volume_60d": 37417818,
-          "volume_vs_avg": -52.473448441105255,
+          "latest_volume": 18051800,
+          "avg_volume_20d": 37898135,
+          "avg_volume_60d": 37418503,
+          "volume_vs_avg": -52.3675769269385,
           "price_change_20d": -1.181646241600931
         },
-        "timestamp": "2026-12-29T03:10:16.342186"
+        "timestamp": "2026-12-29T21:39:35.419057"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3182,7 +3182,7 @@
           "high_60d": 59.80710277699805,
           "low_60d": 52.28639018378343
         },
-        "timestamp": "2026-12-29T03:10:16.348514"
+        "timestamp": "2026-12-29T21:39:35.425660"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3194,9 +3194,9 @@
           "20d": -1.6829998822191494,
           "60d": 5.121578618002931
         },
-        "timestamp": "2026-12-29T03:10:16.349687"
+        "timestamp": "2026-12-29T21:39:35.427331"
       },
-      "timestamp": "2026-12-29T03:10:16.349693"
+      "timestamp": "2026-12-29T21:39:35.427339"
     },
     "XLE": {
       "ticker": "XLE",
@@ -3222,7 +3222,7 @@
           }
         },
         "vs_spy": 3.0357542247732794,
-        "timestamp": "2026-12-29T03:10:16.352224"
+        "timestamp": "2026-12-29T21:39:35.429983"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3236,7 +3236,7 @@
           "sma20": 60.81496410369873,
           "sma50": 62.95306503295898
         },
-        "timestamp": "2026-12-29T03:10:16.353829"
+        "timestamp": "2026-12-29T21:39:35.431883"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3249,7 +3249,7 @@
           "volume_vs_avg": -41.0012518024801,
           "price_change_20d": 0.7966302971696315
         },
-        "timestamp": "2026-12-29T03:10:16.355046"
+        "timestamp": "2026-12-29T21:39:35.433214"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3264,7 +3264,7 @@
           "high_60d": 69.68505906474243,
           "low_60d": 56.33413684387127
         },
-        "timestamp": "2026-12-29T03:10:16.361382"
+        "timestamp": "2026-12-29T21:39:35.439801"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3276,9 +3276,9 @@
           "20d": 1.695587446305158,
           "60d": 0.024982403911155693
         },
-        "timestamp": "2026-12-29T03:10:16.362564"
+        "timestamp": "2026-12-29T21:39:35.441415"
       },
-      "timestamp": "2026-12-29T03:10:16.362570"
+      "timestamp": "2026-12-29T21:39:35.441422"
     },
     "XLV": {
       "ticker": "XLV",
@@ -3304,7 +3304,7 @@
           }
         },
         "vs_spy": 12.565653728815029,
-        "timestamp": "2026-12-29T03:10:16.364830"
+        "timestamp": "2026-12-29T21:39:35.444082"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3318,7 +3318,7 @@
           "sma20": 180.19746780395508,
           "sma50": 181.4512042236328
         },
-        "timestamp": "2026-12-29T03:10:16.366402"
+        "timestamp": "2026-12-29T21:39:35.445967"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3331,7 +3331,7 @@
           "volume_vs_avg": -52.24490702266049,
           "price_change_20d": -0.6654645622986677
         },
-        "timestamp": "2026-12-29T03:10:16.367632"
+        "timestamp": "2026-12-29T21:39:35.447319"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3346,7 +3346,7 @@
           "high_60d": 191.54874427379596,
           "low_60d": 164.52753569089305
         },
-        "timestamp": "2026-12-29T03:10:16.374006"
+        "timestamp": "2026-12-29T21:39:35.454638"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3358,9 +3358,9 @@
           "20d": -1.1508053641427929,
           "60d": 9.554881907952906
         },
-        "timestamp": "2026-12-29T03:10:16.375254"
+        "timestamp": "2026-12-29T21:39:35.456893"
       },
-      "timestamp": "2026-12-29T03:10:16.375260"
+      "timestamp": "2026-12-29T21:39:35.456903"
     },
     "XLI": {
       "ticker": "XLI",
@@ -3386,7 +3386,7 @@
           }
         },
         "vs_spy": 3.94703534723565,
-        "timestamp": "2026-12-29T03:10:16.377544"
+        "timestamp": "2026-12-29T21:39:35.459871"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3400,7 +3400,7 @@
           "sma20": 166.15168304443358,
           "sma50": 165.92560424804688
         },
-        "timestamp": "2026-12-29T03:10:16.379085"
+        "timestamp": "2026-12-29T21:39:35.461888"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3413,7 +3413,7 @@
           "volume_vs_avg": -47.94262887861868,
           "price_change_20d": 1.9580279660117883
         },
-        "timestamp": "2026-12-29T03:10:16.380302"
+        "timestamp": "2026-12-29T21:39:35.463340"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3428,7 +3428,7 @@
           "high_60d": 172.4718133929771,
           "low_60d": 155.18875390312456
         },
-        "timestamp": "2026-12-29T03:10:16.386974"
+        "timestamp": "2026-12-29T21:39:35.470003"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3440,9 +3440,9 @@
           "20d": 2.8140330670430425,
           "60d": 0.9362635263735264
         },
-        "timestamp": "2026-12-29T03:10:16.388225"
+        "timestamp": "2026-12-29T21:39:35.471620"
       },
-      "timestamp": "2026-12-29T03:10:16.388231"
+      "timestamp": "2026-12-29T21:39:35.471627"
     },
     "XLK": {
       "ticker": "XLK",
@@ -3468,7 +3468,7 @@
           }
         },
         "vs_spy": -12.264004341043277,
-        "timestamp": "2026-12-29T03:10:16.390569"
+        "timestamp": "2026-12-29T21:39:35.474278"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3482,7 +3482,7 @@
           "sma20": 161.70722732543945,
           "sma50": 168.3954672241211
         },
-        "timestamp": "2026-12-29T03:10:16.392160"
+        "timestamp": "2026-12-29T21:39:35.476110"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3495,7 +3495,7 @@
           "volume_vs_avg": -47.957252966373744,
           "price_change_20d": 3.5495589831425534
         },
-        "timestamp": "2026-12-29T03:10:16.393416"
+        "timestamp": "2026-12-29T21:39:35.477433"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3510,7 +3510,7 @@
           "high_60d": 202.9407863050404,
           "low_60d": 147.86469616945186
         },
-        "timestamp": "2026-12-29T03:10:16.399769"
+        "timestamp": "2026-12-29T21:39:35.484031"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3522,9 +3522,9 @@
           "20d": 4.648745474908789,
           "60d": -15.2747761619054
         },
-        "timestamp": "2026-12-29T03:10:16.400960"
+        "timestamp": "2026-12-29T21:39:35.485646"
       },
-      "timestamp": "2026-12-29T03:10:16.400965"
+      "timestamp": "2026-12-29T21:39:35.485654"
     },
     "XLY": {
       "ticker": "XLY",
@@ -3550,7 +3550,7 @@
           }
         },
         "vs_spy": 12.17774144910736,
-        "timestamp": "2026-12-29T03:10:16.403238"
+        "timestamp": "2026-12-29T21:39:35.488289"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3564,7 +3564,7 @@
           "sma20": 117.37757682800293,
           "sma50": 117.07077133178711
         },
-        "timestamp": "2026-12-29T03:10:16.404786"
+        "timestamp": "2026-12-29T21:39:35.490213"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3577,7 +3577,7 @@
           "volume_vs_avg": -36.33745063822613,
           "price_change_20d": -1.2514966428284535
         },
-        "timestamp": "2026-12-29T03:10:16.406003"
+        "timestamp": "2026-12-29T21:39:35.491654"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3592,7 +3592,7 @@
           "high_60d": 122.63586613108089,
           "low_60d": 109.24688522811836
         },
-        "timestamp": "2026-12-29T03:10:16.412473"
+        "timestamp": "2026-12-29T21:39:35.498307"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3604,9 +3604,9 @@
           "20d": -0.9881020068381874,
           "60d": 9.166969628245237
         },
-        "timestamp": "2026-12-29T03:10:16.413684"
+        "timestamp": "2026-12-29T21:39:35.499870"
       },
-      "timestamp": "2026-12-29T03:10:16.413689"
+      "timestamp": "2026-12-29T21:39:35.499877"
     },
     "XLP": {
       "ticker": "XLP",
@@ -3632,7 +3632,7 @@
           }
         },
         "vs_spy": 15.287020023168184,
-        "timestamp": "2026-12-29T03:10:16.415902"
+        "timestamp": "2026-12-29T21:39:35.502363"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3646,20 +3646,20 @@
           "sma20": 89.1455234527588,
           "sma50": 89.1208267211914
         },
-        "timestamp": "2026-12-29T03:10:16.417414"
+        "timestamp": "2026-12-29T21:39:35.504120"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 8305500,
-          "avg_volume_20d": 15058425,
-          "avg_volume_60d": 17172681,
-          "volume_vs_avg": -44.84482938952779,
+          "latest_volume": 8354400,
+          "avg_volume_20d": 15060870,
+          "avg_volume_60d": 17173496,
+          "volume_vs_avg": -44.52910090851325,
           "price_change_20d": -1.1166415165120736
         },
-        "timestamp": "2026-12-29T03:10:16.418583"
+        "timestamp": "2026-12-29T21:39:35.505413"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3674,7 +3674,7 @@
           "high_60d": 92.81291616422523,
           "low_60d": 79.29935856732389
         },
-        "timestamp": "2026-12-29T03:10:16.424888"
+        "timestamp": "2026-12-29T21:39:35.511993"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3686,9 +3686,9 @@
           "20d": -2.6850335888005783,
           "60d": 12.27624820230606
         },
-        "timestamp": "2026-12-29T03:10:16.426061"
+        "timestamp": "2026-12-29T21:39:35.513557"
       },
-      "timestamp": "2026-12-29T03:10:16.426067"
+      "timestamp": "2026-12-29T21:39:35.513565"
     },
     "XLB": {
       "ticker": "XLB",
@@ -3714,7 +3714,7 @@
           }
         },
         "vs_spy": 6.599202543164651,
-        "timestamp": "2026-12-29T03:10:16.428337"
+        "timestamp": "2026-12-29T21:39:35.516254"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3728,7 +3728,7 @@
           "sma20": 49.85265979766846,
           "sma50": 50.67704727172852
         },
-        "timestamp": "2026-12-29T03:10:16.429916"
+        "timestamp": "2026-12-29T21:39:35.518092"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3741,7 +3741,7 @@
           "volume_vs_avg": -41.79953597647125,
           "price_change_20d": -3.005740659649825
         },
-        "timestamp": "2026-12-29T03:10:16.431119"
+        "timestamp": "2026-12-29T21:39:35.519410"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3756,7 +3756,7 @@
           "high_60d": 54.182562989695604,
           "low_60d": 46.952271345288295
         },
-        "timestamp": "2026-12-29T03:10:16.437432"
+        "timestamp": "2026-12-29T21:39:35.525953"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3768,9 +3768,9 @@
           "20d": -3.582319198055406,
           "60d": 3.588430722302527
         },
-        "timestamp": "2026-12-29T03:10:16.438716"
+        "timestamp": "2026-12-29T21:39:35.527548"
       },
-      "timestamp": "2026-12-29T03:10:16.438722"
+      "timestamp": "2026-12-29T21:39:35.527556"
     },
     "XLRE": {
       "ticker": "XLRE",
@@ -3796,7 +3796,7 @@
           }
         },
         "vs_spy": 15.153648374339001,
-        "timestamp": "2026-12-29T03:10:16.440964"
+        "timestamp": "2026-12-29T21:39:35.530198"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3810,7 +3810,7 @@
           "sma20": 43.74187679290772,
           "sma50": 43.2736727142334
         },
-        "timestamp": "2026-12-29T03:10:16.442566"
+        "timestamp": "2026-12-29T21:39:35.532007"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3823,7 +3823,7 @@
           "volume_vs_avg": -43.41747345637486,
           "price_change_20d": 4.416849743671625
         },
-        "timestamp": "2026-12-29T03:10:16.443763"
+        "timestamp": "2026-12-29T21:39:35.533337"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3838,7 +3838,7 @@
           "high_60d": 45.28799819946289,
           "low_60d": 39.89670034013373
         },
-        "timestamp": "2026-12-29T03:10:16.449994"
+        "timestamp": "2026-12-29T21:39:35.539858"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3850,9 +3850,9 @@
           "20d": 3.3523350266874585,
           "60d": 12.142876553476878
         },
-        "timestamp": "2026-12-29T03:10:16.451205"
+        "timestamp": "2026-12-29T21:39:35.541636"
       },
-      "timestamp": "2026-12-29T03:10:16.451211"
+      "timestamp": "2026-12-29T21:39:35.541644"
     },
     "XLC": {
       "ticker": "XLC",
@@ -3878,7 +3878,7 @@
           }
         },
         "vs_spy": 9.778071979201963,
-        "timestamp": "2026-12-29T03:10:16.453551"
+        "timestamp": "2026-12-29T21:39:35.544422"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3892,7 +3892,7 @@
           "sma20": 111.47216529846192,
           "sma50": 107.61019577026367
         },
-        "timestamp": "2026-12-29T03:10:16.455247"
+        "timestamp": "2026-12-29T21:39:35.546329"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3905,7 +3905,7 @@
           "volume_vs_avg": -25.39955980463042,
           "price_change_20d": 7.43179058028236
         },
-        "timestamp": "2026-12-29T03:10:16.456559"
+        "timestamp": "2026-12-29T21:39:35.547767"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3920,7 +3920,7 @@
           "high_60d": 118.08999633789062,
           "low_60d": 99.00347115446287
         },
-        "timestamp": "2026-12-29T03:10:16.463111"
+        "timestamp": "2026-12-29T21:39:35.554589"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -3932,9 +3932,9 @@
           "20d": 9.2109850893205,
           "60d": 6.7673001583398396
         },
-        "timestamp": "2026-12-29T03:10:16.464481"
+        "timestamp": "2026-12-29T21:39:35.556425"
       },
-      "timestamp": "2026-12-29T03:10:16.464488"
+      "timestamp": "2026-12-29T21:39:35.556434"
     },
     "TLT": {
       "ticker": "TLT",
@@ -3960,7 +3960,7 @@
           }
         },
         "vs_spy": 6.796491033369245,
-        "timestamp": "2026-12-29T03:10:16.466727"
+        "timestamp": "2026-12-29T21:39:35.559136"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -3972,9 +3972,9 @@
           "price_range_pct": 3.1752435670135117,
           "close": 79.66999816894531,
           "sma20": 80.41945266723633,
-          "sma50": 80.29498611450195
+          "sma50": 80.29498596191407
         },
-        "timestamp": "2026-12-29T03:10:16.468292"
+        "timestamp": "2026-12-29T21:39:35.560990"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -3987,7 +3987,7 @@
           "volume_vs_avg": -36.22820015121343,
           "price_change_20d": -1.4674802769948703
         },
-        "timestamp": "2026-12-29T03:10:16.469513"
+        "timestamp": "2026-12-29T21:39:35.562315"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -3995,14 +3995,14 @@
         "interpretation": "At resistance: 1.2% to $80.62",
         "levels": {
           "current_price": 79.66999816894531,
-          "nearest_resistance": 80.61775306051751,
+          "nearest_resistance": 80.61774541339082,
           "nearest_support": 79.55533301207456,
-          "dist_to_resistance_pct": 1.189600744765218,
+          "dist_to_resistance_pct": 1.1895911462628028,
           "dist_to_support_pct": 0.14413258361114512,
           "high_60d": 82.14612622623709,
           "low_60d": 75.4995186834553
         },
-        "timestamp": "2026-12-29T03:10:16.475884"
+        "timestamp": "2026-12-29T21:39:35.568852"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4014,9 +4014,9 @@
           "20d": -1.1765028757455553,
           "60d": 3.7857192125071215
         },
-        "timestamp": "2026-12-29T03:10:16.477076"
+        "timestamp": "2026-12-29T21:39:35.570488"
       },
-      "timestamp": "2026-12-29T03:10:16.477082"
+      "timestamp": "2026-12-29T21:39:35.570496"
     },
     "TMF": {
       "ticker": "TMF",
@@ -4042,7 +4042,7 @@
           }
         },
         "vs_spy": 11.144003448632766,
-        "timestamp": "2026-12-29T03:10:16.479370"
+        "timestamp": "2026-12-29T21:39:35.573177"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4056,20 +4056,20 @@
           "sma20": 28.85999984741211,
           "sma50": 28.98419994354248
         },
-        "timestamp": "2026-12-29T03:10:16.480986"
+        "timestamp": "2026-12-29T21:39:35.575068"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 3879700,
-          "avg_volume_20d": 4439115,
-          "avg_volume_60d": 5676480,
-          "volume_vs_avg": -12.601948811869034,
+          "latest_volume": 3891100,
+          "avg_volume_20d": 4439685,
+          "avg_volume_60d": 5676670,
+          "volume_vs_avg": -12.356394654125236,
           "price_change_20d": -5.259583553360169
         },
-        "timestamp": "2026-12-29T03:10:16.482295"
+        "timestamp": "2026-12-29T21:39:35.576413"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4084,7 +4084,7 @@
           "high_60d": 30.950000762939453,
           "low_60d": 24.520000457763672
         },
-        "timestamp": "2026-12-29T03:10:16.488909"
+        "timestamp": "2026-12-29T21:39:35.582943"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4096,9 +4096,9 @@
           "20d": -4.774896429406894,
           "60d": 8.133231627770643
         },
-        "timestamp": "2026-12-29T03:10:16.490526"
+        "timestamp": "2026-12-29T21:39:35.584562"
       },
-      "timestamp": "2026-12-29T03:10:16.490534"
+      "timestamp": "2026-12-29T21:39:35.584570"
     },
     "GLD": {
       "ticker": "GLD",
@@ -4124,7 +4124,7 @@
           }
         },
         "vs_spy": -11.029362827702572,
-        "timestamp": "2026-12-29T03:10:16.492901"
+        "timestamp": "2026-12-29T21:39:35.587151"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4138,20 +4138,20 @@
           "sma20": 337.3519989013672,
           "sma50": 350.59380004882814
         },
-        "timestamp": "2026-12-29T03:10:16.494576"
+        "timestamp": "2026-12-29T21:39:35.588995"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 5861800,
-          "avg_volume_20d": 8390230,
-          "avg_volume_60d": 9160010,
-          "volume_vs_avg": -30.13540749180893,
+          "latest_volume": 5884000,
+          "avg_volume_20d": 8391340,
+          "avg_volume_60d": 9160380,
+          "volume_vs_avg": -29.88009066489976,
           "price_change_20d": -0.9423468132857993
         },
-        "timestamp": "2026-12-29T03:10:16.495792"
+        "timestamp": "2026-12-29T21:39:35.590401"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4166,7 +4166,7 @@
           "high_60d": 385.2200012207031,
           "low_60d": 313.9599914550781
         },
-        "timestamp": "2026-12-29T03:10:16.502251"
+        "timestamp": "2026-12-29T21:39:35.596864"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4178,9 +4178,9 @@
           "20d": -1.6088531641773596,
           "60d": -14.040134648564695
         },
-        "timestamp": "2026-12-29T03:10:16.503511"
+        "timestamp": "2026-12-29T21:39:35.598527"
       },
-      "timestamp": "2026-12-29T03:10:16.503517"
+      "timestamp": "2026-12-29T21:39:35.598535"
     },
     "IAU": {
       "ticker": "IAU",
@@ -4206,7 +4206,7 @@
           }
         },
         "vs_spy": -10.994577602874068,
-        "timestamp": "2026-12-29T03:10:16.505786"
+        "timestamp": "2026-12-29T21:39:35.601182"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4220,20 +4220,20 @@
           "sma20": 69.18550033569336,
           "sma50": 71.89120010375977
         },
-        "timestamp": "2026-12-29T03:10:16.507360"
+        "timestamp": "2026-12-29T21:39:35.603025"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 5553000,
-          "avg_volume_20d": 6588375,
-          "avg_volume_60d": 5902341,
-          "volume_vs_avg": -15.715180146849562,
+          "latest_volume": 5581600,
+          "avg_volume_20d": 6589805,
+          "avg_volume_60d": 5902818,
+          "volume_vs_avg": -15.299466372677184,
           "price_change_20d": -0.9395175628946206
         },
-        "timestamp": "2026-12-29T03:10:16.508544"
+        "timestamp": "2026-12-29T21:39:35.604317"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4248,7 +4248,7 @@
           "high_60d": 78.98999786376953,
           "low_60d": 64.38999938964844
         },
-        "timestamp": "2026-12-29T03:10:16.515130"
+        "timestamp": "2026-12-29T21:39:35.610835"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4260,9 +4260,9 @@
           "20d": -1.5465385824843358,
           "60d": -14.005349423736192
         },
-        "timestamp": "2026-12-29T03:10:16.516479"
+        "timestamp": "2026-12-29T21:39:35.612330"
       },
-      "timestamp": "2026-12-29T03:10:16.516486"
+      "timestamp": "2026-12-29T21:39:35.612337"
     },
     "IBIT": {
       "ticker": "IBIT",
@@ -4288,7 +4288,7 @@
           }
         },
         "vs_spy": -39.60807517016411,
-        "timestamp": "2026-12-29T03:10:16.518809"
+        "timestamp": "2026-12-29T21:39:35.614876"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4302,20 +4302,20 @@
           "sma20": 27.80074987411499,
           "sma50": 35.96090000152588
         },
-        "timestamp": "2026-12-29T03:10:16.520441"
+        "timestamp": "2026-12-29T21:39:35.616639"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "volume_confirming_downtrend",
         "interpretation": "Volume increasing on downtrend (pressure)",
         "components": {
-          "latest_volume": 37024900,
-          "avg_volume_20d": 84416890,
-          "avg_volume_60d": 59616321,
-          "volume_vs_avg": -56.14041218528663,
+          "latest_volume": 37414500,
+          "avg_volume_20d": 84436370,
+          "avg_volume_60d": 59622815,
+          "volume_vs_avg": -55.689118326616835,
           "price_change_20d": -16.403396146831085
         },
-        "timestamp": "2026-12-29T03:10:16.521676"
+        "timestamp": "2026-12-29T21:39:35.617948"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4330,7 +4330,7 @@
           "high_60d": 49.38999938964844,
           "low_60d": 24.020000457763672
         },
-        "timestamp": "2026-12-29T03:10:16.528048"
+        "timestamp": "2026-12-29T21:39:35.624661"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4342,9 +4342,9 @@
           "20d": -18.72415841200442,
           "60d": -42.61884699102624
         },
-        "timestamp": "2026-12-29T03:10:16.529229"
+        "timestamp": "2026-12-29T21:39:35.626285"
       },
-      "timestamp": "2026-12-29T03:10:16.529235"
+      "timestamp": "2026-12-29T21:39:35.626294"
     },
     "UUP": {
       "ticker": "UUP",
@@ -4370,7 +4370,7 @@
           }
         },
         "vs_spy": 5.84226915544771,
-        "timestamp": "2026-12-29T03:10:16.531515"
+        "timestamp": "2026-12-29T21:39:35.628997"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4384,7 +4384,7 @@
           "sma20": 30.023000144958495,
           "sma50": 29.546000022888183
         },
-        "timestamp": "2026-12-29T03:10:16.533090"
+        "timestamp": "2026-12-29T21:39:35.630860"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -4397,7 +4397,7 @@
           "volume_vs_avg": -17.525416246488902,
           "price_change_20d": -0.16761393626693044
         },
-        "timestamp": "2026-12-29T03:10:16.534334"
+        "timestamp": "2026-12-29T21:39:35.632228"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4412,7 +4412,7 @@
           "high_60d": 30.530000686645508,
           "low_60d": 28.84000015258789
         },
-        "timestamp": "2026-12-29T03:10:16.540834"
+        "timestamp": "2026-12-29T21:39:35.638831"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4424,9 +4424,9 @@
           "20d": 0.20188887845651315,
           "60d": 2.8314973345855865
         },
-        "timestamp": "2026-12-29T03:10:16.542227"
+        "timestamp": "2026-12-29T21:39:35.640568"
       },
-      "timestamp": "2026-12-29T03:10:16.542233"
+      "timestamp": "2026-12-29T21:39:35.640577"
     },
     "SLV": {
       "ticker": "SLV",
@@ -4452,7 +4452,7 @@
           }
         },
         "vs_spy": -28.432338126657708,
-        "timestamp": "2026-12-29T03:10:16.544530"
+        "timestamp": "2026-12-29T21:39:35.643326"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4466,20 +4466,20 @@
           "sma20": 39.28050003051758,
           "sma50": 42.92679992675781
         },
-        "timestamp": "2026-12-29T03:10:16.546222"
+        "timestamp": "2026-12-29T21:39:35.645183"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 13259200,
-          "avg_volume_20d": 19063730,
-          "avg_volume_60d": 20343976,
-          "volume_vs_avg": -30.44802879604359,
+          "latest_volume": 13416400,
+          "avg_volume_20d": 19071590,
+          "avg_volume_60d": 20346596,
+          "volume_vs_avg": -29.652430657328523,
           "price_change_20d": -2.783500096891345
         },
-        "timestamp": "2026-12-29T03:10:16.547497"
+        "timestamp": "2026-12-29T21:39:35.646544"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4494,7 +4494,7 @@
           "high_60d": 55.86000061035156,
           "low_60d": 34.47999954223633
         },
-        "timestamp": "2026-12-29T03:10:16.554336"
+        "timestamp": "2026-12-29T21:39:35.653093"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4506,9 +4506,9 @@
           "20d": -4.263960000286582,
           "60d": -31.443109947519833
         },
-        "timestamp": "2026-12-29T03:10:16.555861"
+        "timestamp": "2026-12-29T21:39:35.654704"
       },
-      "timestamp": "2026-12-29T03:10:16.555868"
+      "timestamp": "2026-12-29T21:39:35.654712"
     },
     "^VIX": {
       "ticker": "^VIX",
@@ -4534,7 +4534,7 @@
           }
         },
         "vs_spy": 3.794572488857695,
-        "timestamp": "2026-12-29T03:10:16.558237"
+        "timestamp": "2026-12-29T21:39:35.657299"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4548,7 +4548,7 @@
           "sma20": 20.342999839782713,
           "sma50": 21.27259994506836
         },
-        "timestamp": "2026-12-29T03:10:16.559926"
+        "timestamp": "2026-12-29T21:39:35.659336"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -4561,7 +4561,7 @@
           "volume_vs_avg": null,
           "price_change_20d": -29.735879105359654
         },
-        "timestamp": "2026-12-29T03:10:16.561319"
+        "timestamp": "2026-12-29T21:39:35.661704"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4576,7 +4576,7 @@
           "high_60d": 40.029998779296875,
           "low_60d": 14.6899995803833
         },
-        "timestamp": "2026-12-29T03:10:16.568058"
+        "timestamp": "2026-12-29T21:39:35.668352"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4588,9 +4588,9 @@
           "20d": -35.19529335879776,
           "60d": 0.7838006679955711
         },
-        "timestamp": "2026-12-29T03:10:16.569615"
+        "timestamp": "2026-12-29T21:39:35.670052"
       },
-      "timestamp": "2026-12-29T03:10:16.569622"
+      "timestamp": "2026-12-29T21:39:35.670060"
     },
     "EWC": {
       "ticker": "EWC",
@@ -4616,7 +4616,7 @@
           }
         },
         "vs_spy": 3.385879860146168,
-        "timestamp": "2026-12-29T03:10:16.572031"
+        "timestamp": "2026-12-29T21:39:35.672760"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4630,7 +4630,7 @@
           "sma20": 57.236371231079104,
           "sma50": 58.38455368041992
         },
-        "timestamp": "2026-12-29T03:10:16.573779"
+        "timestamp": "2026-12-29T21:39:35.674592"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -4643,7 +4643,7 @@
           "volume_vs_avg": 53.01253988276322,
           "price_change_20d": 1.5072193415616608
         },
-        "timestamp": "2026-12-29T03:10:16.575043"
+        "timestamp": "2026-12-29T21:39:35.675919"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4658,7 +4658,7 @@
           "high_60d": 61.50333819305196,
           "low_60d": 54.390777555829224
         },
-        "timestamp": "2026-12-29T03:10:16.581583"
+        "timestamp": "2026-12-29T21:39:35.682415"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4670,9 +4670,9 @@
           "20d": 1.2612275586119548,
           "60d": 0.37510803928404446
         },
-        "timestamp": "2026-12-29T03:10:16.583012"
+        "timestamp": "2026-12-29T21:39:35.684042"
       },
-      "timestamp": "2026-12-29T03:10:16.583018"
+      "timestamp": "2026-12-29T21:39:35.684049"
     },
     "VGK": {
       "ticker": "VGK",
@@ -4698,7 +4698,7 @@
           }
         },
         "vs_spy": 2.6949493272218072,
-        "timestamp": "2026-12-29T03:10:16.585689"
+        "timestamp": "2026-12-29T21:39:35.686606"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4712,7 +4712,7 @@
           "sma20": 84.81749954223633,
           "sma50": 86.22619995117188
         },
-        "timestamp": "2026-12-29T03:10:16.587428"
+        "timestamp": "2026-12-29T21:39:35.688360"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -4725,7 +4725,7 @@
           "volume_vs_avg": -31.537772094601358,
           "price_change_20d": -0.2808306416342332
         },
-        "timestamp": "2026-12-29T03:10:16.588655"
+        "timestamp": "2026-12-29T21:39:35.689673"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4740,7 +4740,7 @@
           "high_60d": 90.2699966430664,
           "low_60d": 81.66000366210938
         },
-        "timestamp": "2026-12-29T03:10:16.595099"
+        "timestamp": "2026-12-29T21:39:35.696295"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4752,9 +4752,9 @@
           "20d": -0.8031689116439589,
           "60d": -0.31582249364031645
         },
-        "timestamp": "2026-12-29T03:10:16.596371"
+        "timestamp": "2026-12-29T21:39:35.698157"
       },
-      "timestamp": "2026-12-29T03:10:16.596378"
+      "timestamp": "2026-12-29T21:39:35.698168"
     },
     "EWA": {
       "ticker": "EWA",
@@ -4780,7 +4780,7 @@
           }
         },
         "vs_spy": 1.8873061700148797,
-        "timestamp": "2026-12-29T03:10:16.598732"
+        "timestamp": "2026-12-29T21:39:35.701062"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4794,7 +4794,7 @@
           "sma20": 27.10728578567505,
           "sma50": 27.79136100769043
         },
-        "timestamp": "2026-12-29T03:10:16.600416"
+        "timestamp": "2026-12-29T21:39:35.702969"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -4807,7 +4807,7 @@
           "volume_vs_avg": 7.824007634083818,
           "price_change_20d": -0.9110608757253003
         },
-        "timestamp": "2026-12-29T03:10:16.601685"
+        "timestamp": "2026-12-29T21:39:35.704333"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4822,7 +4822,7 @@
           "high_60d": 29.373459610156715,
           "low_60d": 25.350000381469727
         },
-        "timestamp": "2026-12-29T03:10:16.608156"
+        "timestamp": "2026-12-29T21:39:35.710794"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4834,9 +4834,9 @@
           "20d": -0.7333447106895985,
           "60d": -1.123465650847244
         },
-        "timestamp": "2026-12-29T03:10:16.609511"
+        "timestamp": "2026-12-29T21:39:35.712516"
       },
-      "timestamp": "2026-12-29T03:10:16.609518"
+      "timestamp": "2026-12-29T21:39:35.712525"
     },
     "^VIX3M": {
       "ticker": "^VIX3M",
@@ -4862,7 +4862,7 @@
           }
         },
         "vs_spy": 1.2346688872716283,
-        "timestamp": "2026-12-29T03:10:16.611950"
+        "timestamp": "2026-12-29T21:39:35.715250"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4876,7 +4876,7 @@
           "sma20": 21.95499982833862,
           "sma50": 22.019199981689454
         },
-        "timestamp": "2026-12-29T03:10:16.613641"
+        "timestamp": "2026-12-29T21:39:35.717093"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -4889,7 +4889,7 @@
           "volume_vs_avg": null,
           "price_change_20d": -19.354835718952046
         },
-        "timestamp": "2026-12-29T03:10:16.614945"
+        "timestamp": "2026-12-29T21:39:35.718488"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4904,7 +4904,7 @@
           "high_60d": 33.310001373291016,
           "low_60d": 17.579999923706055
         },
-        "timestamp": "2026-12-29T03:10:16.621625"
+        "timestamp": "2026-12-29T21:39:35.725208"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4916,9 +4916,9 @@
           "20d": -23.383710185498064,
           "60d": -1.7761029335904954
         },
-        "timestamp": "2026-12-29T03:10:16.622929"
+        "timestamp": "2026-12-29T21:39:35.726764"
       },
-      "timestamp": "2026-12-29T03:10:16.622936"
+      "timestamp": "2026-12-29T21:39:35.726771"
     },
     "HYG": {
       "ticker": "HYG",
@@ -4944,7 +4944,7 @@
           }
         },
         "vs_spy": 3.807205619936027,
-        "timestamp": "2026-12-29T03:10:16.625203"
+        "timestamp": "2026-12-29T21:39:35.729324"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -4956,22 +4956,22 @@
           "price_range_pct": 1.100136877076545,
           "close": 76.29000091552734,
           "sma20": 75.90279235839844,
-          "sma50": 75.97942886352538
+          "sma50": 75.97942855834961
         },
-        "timestamp": "2026-12-29T03:10:16.626824"
+        "timestamp": "2026-12-29T21:39:35.731115"
       },
       "volume_profile": {
         "name": "Volume Profile",
         "signal": "neutral",
         "interpretation": "Volume patterns neutral",
         "components": {
-          "latest_volume": 14268400,
-          "avg_volume_20d": 35058115,
-          "avg_volume_60d": 43649785,
-          "volume_vs_avg": -59.30072110266054,
+          "latest_volume": 14347300,
+          "avg_volume_20d": 35062060,
+          "avg_volume_60d": 43651100,
+          "volume_vs_avg": -59.080270811241554,
           "price_change_20d": 0.6408739622257187
         },
-        "timestamp": "2026-12-29T03:10:16.628007"
+        "timestamp": "2026-12-29T21:39:35.732407"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -4986,7 +4986,7 @@
           "high_60d": 76.74407361088727,
           "low_60d": 75.3293023504239
         },
-        "timestamp": "2026-12-29T03:10:16.634341"
+        "timestamp": "2026-12-29T21:39:35.738922"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -4998,9 +4998,9 @@
           "20d": 0.6540131320014853,
           "60d": 0.7964337990739034
         },
-        "timestamp": "2026-12-29T03:10:16.635617"
+        "timestamp": "2026-12-29T21:39:35.740611"
       },
-      "timestamp": "2026-12-29T03:10:16.635624"
+      "timestamp": "2026-12-29T21:39:35.740619"
     },
     "LQD": {
       "ticker": "LQD",
@@ -5026,7 +5026,7 @@
           }
         },
         "vs_spy": 5.156084390547877,
-        "timestamp": "2026-12-29T03:10:16.637965"
+        "timestamp": "2026-12-29T21:39:35.743481"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -5037,10 +5037,10 @@
           "direction_consistency": 60.0,
           "price_range_pct": 1.1801024912657072,
           "close": 102.91999816894531,
-          "sma20": 102.99684638977051,
-          "sma50": 102.82639221191407
+          "sma20": 102.99684600830078,
+          "sma50": 102.82639190673828
         },
-        "timestamp": "2026-12-29T03:10:16.639643"
+        "timestamp": "2026-12-29T21:39:35.745424"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -5051,9 +5051,9 @@
           "avg_volume_20d": 25277500,
           "avg_volume_60d": 29101305,
           "volume_vs_avg": -43.90584511917714,
-          "price_change_20d": -0.14518624758911303
+          "price_change_20d": -0.14517885616115445
         },
-        "timestamp": "2026-12-29T03:10:16.640881"
+        "timestamp": "2026-12-29T21:39:35.746812"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -5068,7 +5068,7 @@
           "high_60d": 103.96184526279144,
           "low_60d": 100.07701479518052
         },
-        "timestamp": "2026-12-29T03:10:16.647412"
+        "timestamp": "2026-12-29T21:39:35.753312"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -5080,9 +5080,9 @@
           "20d": -0.17398233358920656,
           "60d": 2.1453125696857533
         },
-        "timestamp": "2026-12-29T03:10:16.648823"
+        "timestamp": "2026-12-29T21:39:35.754993"
       },
-      "timestamp": "2026-12-29T03:10:16.648830"
+      "timestamp": "2026-12-29T21:39:35.755001"
     },
     "^TNX": {
       "ticker": "^TNX",
@@ -5092,23 +5092,23 @@
         "interpretation": "Underperforming SPY by 0.8% over 60 days",
         "periods": {
           "5d": {
-            "ticker_return": 1.14481139122673,
+            "ticker_return": 1.1448018142604877,
             "spy_return": 1.5383772413777974,
-            "outperformance": -0.3935658501510675
+            "outperformance": -0.39357542711730975
           },
           "20d": {
-            "ticker_return": 2.0259397102383447,
+            "ticker_return": 2.0259300498418398,
             "spy_return": 1.7393450841713065,
-            "outperformance": 0.2865946260670382
+            "outperformance": 0.28658496567053326
           },
           "60d": {
-            "ticker_return": -3.8380702162520763,
+            "ticker_return": -3.8380793214107367,
             "spy_return": -3.0107718208621237,
-            "outperformance": -0.8272983953899526
+            "outperformance": -0.827307500548613
           }
         },
-        "vs_spy": -0.8272983953899526,
-        "timestamp": "2026-12-29T03:10:16.651153"
+        "vs_spy": -0.827307500548613,
+        "timestamp": "2026-12-29T21:39:35.757639"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -5117,12 +5117,12 @@
         "interpretation": "Choppy/sideways: No clear trend, 4.7% 20-day range",
         "components": {
           "direction_consistency": 55.00000000000001,
-          "price_range_pct": 4.706115502528203,
-          "close": 5.0360002517700195,
-          "sma20": 4.978200054168701,
-          "sma50": 4.986840028762817
+          "price_range_pct": 4.706115948130038,
+          "close": 5.035999774932861,
+          "sma20": 4.978200030326843,
+          "sma50": 4.986840019226074
         },
-        "timestamp": "2026-12-29T03:10:16.652909"
+        "timestamp": "2026-12-29T21:39:35.759461"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -5133,38 +5133,38 @@
           "avg_volume_20d": 0,
           "avg_volume_60d": 0,
           "volume_vs_avg": null,
-          "price_change_20d": 2.295356411813354
+          "price_change_20d": 2.295346725906966
         },
-        "timestamp": "2026-12-29T03:10:16.654247"
+        "timestamp": "2026-12-29T21:39:35.760842"
       },
       "support_resistance": {
         "name": "Support/Resistance",
         "signal": "at_resistance",
         "interpretation": "At resistance: 1.2% to $5.10",
         "levels": {
-          "current_price": 5.0360002517700195,
+          "current_price": 5.035999774932861,
           "nearest_resistance": 5.0970001220703125,
           "nearest_support": 4.939000129699707,
-          "dist_to_resistance_pct": 1.211276156685126,
-          "dist_to_support_pct": 1.9639627358384093,
+          "dist_to_resistance_pct": 1.2112857399455335,
+          "dist_to_support_pct": 1.9639530813102324,
           "high_60d": 5.363999843597412,
           "low_60d": 4.801000118255615
         },
-        "timestamp": "2026-12-29T03:10:16.660884"
+        "timestamp": "2026-12-29T21:39:35.767441"
       },
       "price_momentum": {
         "name": "Price Momentum",
         "signal": "slightly_positive",
         "interpretation": "Slightly positive: +2.0% over 20 days",
         "periods": {
-          "5d": 1.14481139122673,
-          "10d": 3.133327011961362,
-          "20d": 2.0259397102383447,
-          "60d": -3.8380702162520763
+          "5d": 1.1448018142604877,
+          "10d": 3.1333172467111314,
+          "20d": 2.0259300498418398,
+          "60d": -3.8380793214107367
         },
-        "timestamp": "2026-12-29T03:10:16.662416"
+        "timestamp": "2026-12-29T21:39:35.769050"
       },
-      "timestamp": "2026-12-29T03:10:16.662423"
+      "timestamp": "2026-12-29T21:39:35.769058"
     },
     "^IRX": {
       "ticker": "^IRX",
@@ -5190,7 +5190,7 @@
           }
         },
         "vs_spy": 11.247834125646438,
-        "timestamp": "2026-12-29T03:10:16.664797"
+        "timestamp": "2026-12-29T21:39:35.771735"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -5204,7 +5204,7 @@
           "sma20": 4.259749960899353,
           "sma50": 4.148039979934692
         },
-        "timestamp": "2026-12-29T03:10:16.666539"
+        "timestamp": "2026-12-29T21:39:35.773584"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -5217,7 +5217,7 @@
           "volume_vs_avg": null,
           "price_change_20d": 3.93055493751846
         },
-        "timestamp": "2026-12-29T03:10:16.667852"
+        "timestamp": "2026-12-29T21:39:35.774961"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -5232,7 +5232,7 @@
           "high_60d": 4.340000152587891,
           "low_60d": 3.950000047683716
         },
-        "timestamp": "2026-12-29T03:10:16.674486"
+        "timestamp": "2026-12-29T21:39:35.781787"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -5244,9 +5244,9 @@
           "20d": 3.780401383688936,
           "60d": 8.237062304784315
         },
-        "timestamp": "2026-12-29T03:10:16.676121"
+        "timestamp": "2026-12-29T21:39:35.783465"
       },
-      "timestamp": "2026-12-29T03:10:16.676128"
+      "timestamp": "2026-12-29T21:39:35.783473"
     },
     "XEQT.TO": {
       "ticker": "XEQT.TO",
@@ -5272,7 +5272,7 @@
           }
         },
         "vs_spy": 1.3320371384580643,
-        "timestamp": "2026-12-29T03:10:16.678608"
+        "timestamp": "2026-12-29T21:39:35.786110"
       },
       "trend_strength": {
         "name": "Trend Strength",
@@ -5286,7 +5286,7 @@
           "sma20": 44.0004997253418,
           "sma50": 44.40559989929199
         },
-        "timestamp": "2026-12-29T03:10:16.680371"
+        "timestamp": "2026-12-29T21:39:35.787994"
       },
       "volume_profile": {
         "name": "Volume Profile",
@@ -5299,7 +5299,7 @@
           "volume_vs_avg": -43.18147364335915,
           "price_change_20d": 1.8758544145667022
         },
-        "timestamp": "2026-12-29T03:10:16.681643"
+        "timestamp": "2026-12-29T21:39:35.789329"
       },
       "support_resistance": {
         "name": "Support/Resistance",
@@ -5314,7 +5314,7 @@
           "high_60d": 46.380001068115234,
           "low_60d": 41.810001373291016
         },
-        "timestamp": "2026-12-29T03:10:16.688135"
+        "timestamp": "2026-12-29T21:39:35.795920"
       },
       "price_momentum": {
         "name": "Price Momentum",
@@ -5326,13 +5326,13 @@
           "20d": 3.0236803310129012,
           "60d": -1.6787346824040594
         },
-        "timestamp": "2026-12-29T03:10:16.689777"
+        "timestamp": "2026-12-29T21:39:35.797484"
       },
-      "timestamp": "2026-12-29T03:10:16.689785"
+      "timestamp": "2026-12-29T21:39:35.797492"
     }
   },
   "metadata": {
-    "generated_at": "2026-12-29T03:10:16.689787",
+    "generated_at": "2026-12-29T21:39:35.797495",
     "ticker_count": 65,
     "successful": 65
   }
