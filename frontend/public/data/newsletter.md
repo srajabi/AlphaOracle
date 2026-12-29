@@ -7,8 +7,8 @@
 | Signal | State | Detail |
 |---|---|---|
 | Trend (monthly 200dma) | risk_on | 1.18% vs SMA, as of 2026-11-30 |
-| VIX term structure | clear | ratio 0.855 |
-| Credit (HYG/LQD 63d) | clear | -0.0143 |
+| VIX term structure | clear | ratio 0.845 |
+| Credit (HYG/LQD 63d) | clear | -0.0174 |
 | Canary breadth | half_defensive | negative: ['TLT'] |
 
 ## Thesis Sentinel
