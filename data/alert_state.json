@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T01:29:26.279718+00:00",
-  "last_message_utc": "2026-12-24T00:41:03.670702+00:00",
+  "updated_at_utc": "2026-12-30T20:58:31.349233+00:00",
+  "last_message_utc": "2026-12-30T20:58:31.349233+00:00",
   "states": {
     "mandate:P_sleeve": "SLEEVE_INVESTED",
     "mandate:Y_core_sleeve": "SLEEVE_INVESTED",
@@ -8,6 +8,6 @@
     "signal:slow_channel": "risk_on",
     "signal:fast_channel": "clear",
     "signal:credit": "clear",
-    "signal:canary": "half_defensive"
+    "signal:canary": "full_defensive"
   }
 }
