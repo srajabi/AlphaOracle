@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-30T20:58:31.308503+00:00",
+  "generated_at_utc": "2026-12-31T01:16:15.314193+00:00",
   "ips": "claude/ips_case_study.md",
   "signals": {
     "slow_channel": {
@@ -12,7 +12,7 @@
     "fast_channel": {
       "state": "clear",
       "vix_vix3m_5d_median": 0.843,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "credit": {
       "state": "clear",
