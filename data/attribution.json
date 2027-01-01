@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2027-01-01T01:33:07.590695+00:00",
+  "generated_at_utc": "2027-01-01T21:32:14.678625+00:00",
   "accounts": {
     "dev": {
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 214,
+        "observations": 215,
         "total_return": -0.12815,
-        "annualized_return": -0.149125,
-        "sharpe": -1.854867,
+        "annualized_return": -0.148485,
+        "sharpe": -1.85049,
         "max_dd": -0.12815,
         "current_dd": -0.12815
       },
@@ -21,12 +21,12 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 200,
-        "total_return": -0.0932,
-        "annualized_return": -0.115975,
-        "sharpe": -0.211312,
+        "observations": 201,
+        "total_return": -0.105467,
+        "annualized_return": -0.13041,
+        "sharpe": -0.262393,
         "max_dd": -0.286749,
-        "current_dd": -0.179042
+        "current_dd": -0.190148
       },
       "vs_expectation": {
         "status": "insufficient_history",
@@ -37,10 +37,10 @@
       "ok": true,
       "strategy": "reddit_200sma_tqqq",
       "metrics": {
-        "observations": 200,
+        "observations": 201,
         "total_return": 0.225541,
-        "annualized_return": 0.292091,
-        "sharpe": 0.812813,
+        "annualized_return": 0.290445,
+        "sharpe": 0.810783,
         "max_dd": -0.600824,
         "current_dd": -0.471151
       },
@@ -58,10 +58,10 @@
       "ok": true,
       "strategy": "dual_momentum_rotation",
       "metrics": {
-        "observations": 200,
+        "observations": 201,
         "total_return": -0.081637,
-        "annualized_return": -0.101748,
-        "sharpe": 0.166437,
+        "annualized_return": -0.101268,
+        "sharpe": 0.166022,
         "max_dd": -0.441345,
         "current_dd": -0.272763
       },
@@ -81,10 +81,10 @@
       "ok": true,
       "strategy": "sector_momentum_top3_filtered",
       "metrics": {
-        "observations": 200,
+        "observations": 201,
         "total_return": -0.055547,
-        "annualized_return": -0.069476,
-        "sharpe": -0.169241,
+        "annualized_return": -0.069143,
+        "sharpe": -0.168819,
         "max_dd": -0.229186,
         "current_dd": -0.178619
       },
@@ -104,10 +104,10 @@
       "ok": true,
       "strategy": null,
       "metrics": {
-        "observations": 200,
+        "observations": 201,
         "total_return": -0.00243,
-        "annualized_return": -0.00306,
-        "sharpe": -0.044249,
+        "annualized_return": -0.003045,
+        "sharpe": -0.044139,
         "max_dd": -0.039402,
         "current_dd": -0.004536
       },
