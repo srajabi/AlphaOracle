@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-01T01:33:05.608074+00:00",
+  "last_updated_utc": "2027-01-01T21:32:12.685354+00:00",
   "accounts": {
     "dev": {
       "account_id": "dev",
@@ -7,7 +7,7 @@
       "strategy": "Advanced LLM Strategy",
       "frequency": "2x Daily (10 AM & 3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T01:33:04.015006+00:00",
+      "last_updated_utc": "2027-01-01T21:32:11.085916+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -25,32 +25,32 @@
       "strategy": "Standard LLM Strategy",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T01:33:04.280699+00:00",
+      "last_updated_utc": "2027-01-01T21:32:11.351914+00:00",
       "ok": true,
       "error": "",
       "account": {
         "status": "ACTIVE",
         "cash": -244670.41,
-        "equity": 334089.764882,
+        "equity": 334123.680902,
         "buying_power": 0.0,
-        "portfolio_value": 89419.35
+        "portfolio_value": 89453.27
       },
       "positions": [
         {
           "symbol": "AVGO",
           "qty": 10.328482377,
-          "market_value": 3997.872528,
-          "current_price": 387.0726,
+          "market_value": 3995.573408,
+          "current_price": 386.85,
           "avg_entry_price": 422.06007,
-          "unrealized_pl": -361.367467
+          "unrealized_pl": -363.666587
         },
         {
           "symbol": "CRWD",
           "qty": 15.610769023,
-          "market_value": 4191.491483,
-          "current_price": 268.5,
+          "market_value": 4208.195006,
+          "current_price": 269.57,
           "avg_entry_price": 223.396426,
-          "unrealized_pl": 704.101476
+          "unrealized_pl": 720.804999
         },
         {
           "symbol": "GLD",
@@ -79,18 +79,18 @@
         {
           "symbol": "NVDA",
           "qty": 23.683251164,
-          "market_value": 3184.213119,
-          "current_price": 134.45,
+          "market_value": 3193.686419,
+          "current_price": 134.85,
           "avg_entry_price": 220.877191,
-          "unrealized_pl": -2046.876872
+          "unrealized_pl": -2037.403572
         },
         {
           "symbol": "QQQ",
           "qty": 12.09723242,
-          "market_value": 8008.004945,
-          "current_price": 661.97,
+          "market_value": 8014.658423,
+          "current_price": 662.52,
           "avg_entry_price": 721.31705,
-          "unrealized_pl": -717.935057
+          "unrealized_pl": -711.281579
         },
         {
           "symbol": "QUAL",
@@ -119,10 +119,10 @@
         {
           "symbol": "TSM",
           "qty": 10.348026519,
-          "market_value": 3505.527473,
-          "current_price": 338.7629,
+          "market_value": 3508.912312,
+          "current_price": 339.09,
           "avg_entry_price": 421.262933,
-          "unrealized_pl": -853.712529
+          "unrealized_pl": -850.32769
         },
         {
           "symbol": "VOO",
@@ -196,7 +196,7 @@
       "strategy": "TQQQ Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T01:33:04.546806+00:00",
+      "last_updated_utc": "2027-01-01T21:32:11.616121+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -214,7 +214,7 @@
       "strategy": "Dual Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T01:33:04.816938+00:00",
+      "last_updated_utc": "2027-01-01T21:32:11.885829+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -232,7 +232,7 @@
       "strategy": "Sector Rotation",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T01:33:05.076903+00:00",
+      "last_updated_utc": "2027-01-01T21:32:12.154011+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -250,7 +250,7 @@
       "strategy": "Mean Reversion",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T01:33:05.345193+00:00",
+      "last_updated_utc": "2027-01-01T21:32:12.414462+00:00",
       "ok": true,
       "error": "",
       "account": {
