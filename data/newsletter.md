@@ -1,4 +1,4 @@
-# AlphaOracle Daily - 2027-01-01
+# AlphaOracle Daily - 2027-01-02
 
 ## Signals (rules govern; everything below is commentary)
 

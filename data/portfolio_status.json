@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2027-01-01T21:32:12.685354+00:00",
+  "last_updated_utc": "2027-01-02T01:29:54.063960+00:00",
   "accounts": {
     "dev": {
       "account_id": "dev",
@@ -7,7 +7,7 @@
       "strategy": "Advanced LLM Strategy",
       "frequency": "2x Daily (10 AM & 3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T21:32:11.085916+00:00",
+      "last_updated_utc": "2027-01-02T01:29:52.432056+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -25,7 +25,7 @@
       "strategy": "Standard LLM Strategy",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T21:32:11.351914+00:00",
+      "last_updated_utc": "2027-01-02T01:29:52.711824+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -196,7 +196,7 @@
       "strategy": "TQQQ Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T21:32:11.616121+00:00",
+      "last_updated_utc": "2027-01-02T01:29:52.984809+00:00",
       "ok": true,
       "error": "",
       "account": {
@@ -214,14 +214,14 @@
       "strategy": "Dual Momentum",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T21:32:11.885829+00:00",
+      "last_updated_utc": "2027-01-02T01:29:53.253746+00:00",
       "ok": true,
       "error": "",
       "account": {
         "status": "ACTIVE",
         "cash": 91836.31,
         "equity": 0,
-        "buying_power": 367345.24,
+        "buying_power": 19151.64,
         "portfolio_value": 91836.31
       },
       "positions": []
@@ -232,14 +232,14 @@
       "strategy": "Sector Rotation",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T21:32:12.154011+00:00",
+      "last_updated_utc": "2027-01-02T01:29:53.530330+00:00",
       "ok": true,
       "error": "",
       "account": {
         "status": "ACTIVE",
         "cash": 94445.35,
         "equity": 0,
-        "buying_power": 377781.4,
+        "buying_power": 19335.26,
         "portfolio_value": 94445.35
       },
       "positions": []
@@ -250,7 +250,7 @@
       "strategy": "Mean Reversion",
       "frequency": "EOD (3:30 PM ET)",
       "paper_trading": true,
-      "last_updated_utc": "2027-01-01T21:32:12.414462+00:00",
+      "last_updated_utc": "2027-01-02T01:29:53.798589+00:00",
       "ok": true,
       "error": "",
       "account": {
